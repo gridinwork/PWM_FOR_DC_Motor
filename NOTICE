@@ -1,0 +1,11 @@
+PCB_PWM v1h - PWM controller for a 12 V brushed DC motor
+Copyright 2026 GEC Engineering
+
+This product is a modified version of "DC Motor Controller" rev 1.2
+by sascha432 (OSHWLab user sascha23095123423), Apache License 2.0:
+  https://oshwlab.com/sascha23095123423/project_dzierqaj
+  https://github.com/sascha432/motor_controller_stm32
+
+The schematic, board layout and parts list were changed by GEC Engineering
+in December 2026. The list of changes is in README.md, section
+"Origin and license".

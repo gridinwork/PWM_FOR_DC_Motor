@@ -1,0 +1,7 @@
+*.zip binary
+*.epro binary
+*.png binary
+*.pdf binary
+*.step -text
+*.net -text
+*.ipc -text

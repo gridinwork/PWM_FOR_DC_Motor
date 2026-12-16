@@ -1,0 +1,208 @@
+# PWM controller for a 12 V brushed DC motor
+
+[Русская версия](README_RU.md)
+
+![Board, 3D view](images/3d_front.png)
+
+A PWM speed controller for a 12 V brushed DC motor, with an STM32F107 microcontroller, a TI DRV8701 gate driver and an H-bridge of eight MOSFETs. Speed is set with a potentiometer, the motor is controlled with RUN and STOP buttons, and an emergency stop button switches the motor driver off in hardware.
+
+> **Status: v1h, 16 Dec 2026. The board has not been built yet and there is no firmware for it.**
+> The design was checked from the files only (schematic, Gerber, netlist, DRC). The currents below are design targets, not measurements. The pictures are 3D renders, not photos.
+
+| Parameter | Value |
+|---|---|
+| Supply | 12 V DC, working range 11–14.8 V |
+| Motor | brushed DC, one direction, 12 V / 60 W |
+| Motor current | design target: 15 A continuous, 30 A for 1 s |
+| PWM | 20 kHz or higher, 0–100 % |
+| Current limit | set by firmware through a DAC, 10–12 A suggested |
+| Board | 112.75 × 74.93 × 1.6 mm, 2 layers, 1 oz copper |
+| Parts | 124 on the board, all with LCSC part numbers |
+
+## How it works
+
+```mermaid
+flowchart LR
+  IN["X1<br/>12 V in"] --> F2["F2 30 A<br/>D2, D3 TVS<br/>4 x 1000 uF"]
+  F2 --> BR["H-bridge<br/>Q1-Q8"]
+  BR <--> M["X2<br/>motor"]
+  BR --> SH["4 mOhm shunt"]
+  F2 --> F1["F1 1.5 A<br/>D7, D4"] --> BK["U15 buck<br/>3.3 V"]
+  BK --> MCU["U7<br/>STM32F107"]
+  MCU -- "PWM, current limit" --> DRV["U2<br/>DRV8701"]
+  DRV -- gates --> BR
+  SH --> DRV
+  SH --> INA["U8 INA381"] -- "current, overcurrent" --> MCU
+  POT["X4<br/>speed"] --> MCU
+  BTN["X3<br/>RUN, STOP"] <--> MCU
+  ES["X5<br/>E-stop"] -- "nSLEEP, in hardware" --> DRV
+  ES --> MCU
+```
+
+1. **Speed control.** The microcontroller reads the potentiometer and sends PWM to the DRV8701. The driver switches the bridge MOSFETs, so the motor gets full voltage in short pulses. The longer the pulse, the higher the average voltage and the speed.
+2. **Between pulses** both low-side switches are on. The motor current keeps circulating through them and is not pushed back into the supply.
+3. **Current is watched twice.** The DRV8701 limits it on every PWM cycle by itself. The INA381 gives the microcontroller a current reading and a separate overcurrent signal.
+4. **The emergency stop does not depend on firmware.** Its contact holds the driver awake. When the contact opens, or the wire breaks, the driver turns all eight MOSFETs off.
+
+### Power input
+
+`X1 → F2 (30 A) → VCC` feeds the bridge. D2 and D3 (SMCJ24A) clamp short voltage spikes, four 1000 µF capacitors smooth the bridge current.
+
+The logic has its own branch: `VCC → F1 (1.5 A) → D4 → VCC2 → U15 → 3.3 V`. D7 (SMCJ33A) works together with F1: at a dangerous voltage D7 conducts and blows the fuse, which saves the 3.3 V converter and the microcontroller.
+
+**There is no reverse polarity protection.** Check the polarity with a multimeter before the first power-up.
+
+### Motor driver and bridge
+
+![Driver and bridge schematic](images/sch_bridge.png)
+
+Each of the four bridge arms has two MOSFETs in parallel. The driver is controlled with two signals:
+
+| IN1 (PA8) | IN2 (PA9) | Motor |
+|---|---|---|
+| 0 | 0 | coasts |
+| 0 | 1 | runs, plus on terminal M+ (working direction) |
+| 1 | 0 | would run the other way, not used |
+| 1 | 1 | brakes through the low-side switches |
+
+To run at part speed, keep IN2 = 1 and put inverted PWM on IN1. The bridge then alternates between "runs" and "brakes".
+
+The driver's current limit is `I = (VREF − VOFF) / (20 × 0.004 Ω)`, where VREF comes from DAC output PA4 and VOFF is 50–250 mV. About 0.85 V gives 10 A, about 1.01 V gives 12 A (at VOFF = 50 mV).
+
+### Measurements
+
+| Signal | Pin | Scale |
+|---|---|---|
+| Motor current | PA2 | 80 mV per amp, saturates near 40 A |
+| Supply voltage | PA3 | 0.0834 V per volt, reads about 0.4 V low because of D4 |
+| MOSFET temperature | PC5 | NTC 10 kΩ, B3950 |
+| Potentiometer | PA1 | full scale about 3.0 V |
+| Overcurrent from INA381 | PB12 | low = fault, threshold from DAC PA5 |
+| Driver fault | PB14 | low = fault |
+| Driver is limiting current | PD11 | low = limiting |
+
+While the bridge brakes, the current does not pass through the shunt, so neither protection sees it.
+
+### Emergency stop
+
+![Emergency stop schematic](images/sch_estop.png)
+
+Use a latching button with one NC and one NO contact. Both contacts get +12 V from X5 pin 1.
+
+- **NC contact (pin 2)** feeds `ESTOP_OK`, which drives nSLEEP of the driver and pin PE4. Contact open means the driver is off and the motor coasts. D11 also pulls PB12 low, so the timer can block the PWM at the same moment.
+- **NO contact (pin 3)** feeds `ESTOP_NO` (pin PE2) and lets the firmware check the button.
+
+| PE4 | PE2 | Meaning | Action |
+|---|---|---|---|
+| 1 | 0 | button released | motor may run |
+| 0 | 1 | button pressed | stop |
+| 0 | 0 | broken wire, or F3 has tripped | stop |
+| 1 | 1 | NC wire shorted to +12 V or to the NO wire | fault, do not start until repaired |
+
+The "1 / 1" case is important: the hardware stop does not work there, only the firmware can refuse to start.
+
+This circuit is not a certified safety function. It does not brake the motor and cannot help if a MOSFET or the driver has failed short.
+
+### Buttons and lamps
+
+RUN is a normally open contact, STOP is normally closed, so a broken STOP wire acts like a pressed STOP. The inputs tolerate 12 V on the wire. R55 and R56 give about 5 mA through the contacts to keep them reliable. The lamps are 12 V, about 15–20 mA each, switched by Q11 and Q12, and their supply is protected by the resettable fuse F3.
+
+## Connectors
+
+![Connector map](images/connectors.png)
+
+| Connector | Pins | Use |
+|---|---|---|
+| **X1** KF7.62-2P | 1 +12 V, 2 GND | supply, 14 AWG wire |
+| **X2** KF7.62-2P | 1 M−, 2 M+ | motor, 14 AWG wire |
+| **X3** DB125-2.54-6P | 1 GND, 2 RUN, 3 STOP, 4 +12 V lamps, 5 RUN lamp −, 6 STOP lamp − | buttons |
+| **X4** DB125-2.54-3P | 1 3.3 V through 1 kΩ, 2 wiper, 3 GND | 10 kΩ linear potentiometer |
+| **X5** DB125-2.54-3P | 1 +12 V, 2 NC return, 3 NO return | emergency stop |
+| **H1** 1×6, 2.54 mm | 1 3.3 V, 2 SWCLK, 3 GND, 4 SWDIO, 5 NRST, 6 SWO | ST-Link |
+| **H2** 1×3, 2.54 mm | 1 GND, 2 RX (PC11), 3 TX (PC10) | UART4, 3.3 V levels |
+
+## What the firmware must do
+
+The board needs its own firmware. The [original author's firmware](https://github.com/sascha432/motor_controller_stm32) is for a board with a display, an encoder and USB, so it is useful only as a reference for the clock, TIM1, ADC, DAC and DRV8701 setup.
+
+1. Run TIM1 on PA8 and PA9 at 20 kHz or higher.
+2. Set both DAC thresholds (PA4, PA5) before the motor starts.
+3. Enable the TIM1 break input on PB12, **active low, with automatic output off** (`BreakState = TIM_BREAK_ENABLE`, `BreakPolarity = TIM_BREAKPOLARITY_LOW`, `AutomaticOutput = TIM_AUTOMATICOUTPUT_DISABLE`). The original code uses the opposite settings. With them the motor would restart by itself when the emergency stop is released.
+4. Before every start check PE4 = 1 and PE2 = 0. After an emergency stop, start only on a new press of RUN.
+5. Do not start if RUN is already held at power-up.
+6. Treat PD9 high as STOP (the contact is normally closed).
+7. Stop on low voltage (about 9 V), overheating, a driver fault and a stalled motor.
+8. Enable the independent watchdog.
+
+Other pins: RUN lamp PB11, STOP lamp PE6, RUN button PD8, EEPROM AT24C02 on PB8 / PB9 (address 0x50). The full list is in [nets.md](hardware/schematic/nets.md).
+
+## Dimensions
+
+Origin is the lower left corner, top view, in mm.
+
+| Item | Value |
+|---|---|
+| Board | 112.75 × 74.93 × 1.6, corner radius 3 |
+| Holes | 4 × Ø3.2 (M3): (3.55; 3.80), (109.19; 3.80), (3.55; 71.13), (109.19; 71.13) |
+| Height above the board | 24.9 (capacitors), terminals X1 and X2 12.1 |
+| Below the board | 3.4 |
+
+![Side view](images/3d_side.png)
+
+## Files
+
+| Folder | Contents |
+|---|---|
+| [hardware/easyeda](hardware/easyeda) | EasyEDA Pro project, schematic and board. Open with File → Import → EasyEDA Pro |
+| [hardware/schematic](hardware/schematic) | schematic PDF, netlist, list of nets and pins |
+| [hardware/gerber](hardware/gerber) | Gerber and drill files, one zip |
+| [hardware/assembly](hardware/assembly) | BOM and placement file for JLCPCB, full BOM with manufacturers |
+| [hardware/3d](hardware/3d) | STEP model with all parts |
+| [hardware/checks](hardware/checks) | DRC report and rules, IPC-D-356A netlist |
+
+## Ordering
+
+2 layers, 1.6 mm, 1 oz copper, lead-free HASL, Standard assembly on **both sides** (D2, D3 and C42–C45 are on the bottom).
+
+- In the JLCPCB viewer check the rotation and pin 1 of every IC, diode, transistor and terminal before paying. The placement file has not been checked there yet.
+- The fuse link for F1 is not assembled by the factory. Buy it separately: 5 × 20 mm, 1.5 A, fast-acting.
+
+## First power-up
+
+1. Check the polarity on X1 and look for a short between +12 V and GND.
+2. Power the board from a bench supply with a low current limit, motor disconnected. The 3.3 V LED (D8) should light up.
+3. Flash the firmware through H1 and check the buttons, the potentiometer and all four emergency stop states without the motor.
+4. Connect the motor with a low current limit first, then raise it and watch the MOSFET temperature.
+
+## Known limits
+
+- No reverse polarity protection and no isolation between two supplies.
+- A long automotive load dump (tens to hundreds of milliseconds) can destroy D2 and D3. Short spikes are clamped.
+- If F4 blows, the driver loses power but its fault output stays high. The firmware can detect this as "PWM is on, current is zero".
+- A broken ground wire on the potentiometer gives almost full speed.
+
+## Schematic
+
+![Schematic](images/schematic.png)
+
+## More views
+
+| Power side | Top | Bottom |
+|---|---|---|
+| ![Power side](images/3d_power_side.png) | ![Top](images/3d_top.png) | ![Bottom](images/3d_bottom.png) |
+
+| PCB top (Gerber) | PCB bottom (Gerber, seen from below) |
+|---|---|
+| ![PCB top](images/pcb_top.png) | ![PCB bottom](images/pcb_bottom.png) |
+
+## Origin and license
+
+This board is derived from [DC Motor Controller](https://oshwlab.com/sascha23095123423/project_dzierqaj) rev 1.2 by sascha432, Apache License 2.0.
+
+**Removed:** display, encoder, USB, LED string driver, speed sensor connector.
+**Added:** screw terminals, RUN and STOP inputs, lamp switches, speed potentiometer input, two-channel emergency stop, separate driver fuse.
+**Replaced:** MOSFETs, input TVS diodes and several passive parts. The board was rearranged and shortened.
+
+Published under the same [Apache License 2.0](LICENSE), see [NOTICE](NOTICE). The design comes without any warranty; check it yourself before building.
+
+GEC Engineering

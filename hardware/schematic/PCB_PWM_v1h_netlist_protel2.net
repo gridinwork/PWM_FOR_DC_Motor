@@ -1,0 +1,6913 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+Q1
+FOOTPRINT
+TDSON-8_L5.9-W5.2-P1.27-BL-1
+PARTTYPE
+WSD60N10GDN56
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+WSD60N10GDN56
+Designator
+Q1
+Symbol
+AON6226-MS
+Device
+WSD60N10GDN56
+Supplier
+LCSC
+Supplier Part
+C719101
+Manufacturer
+Winsok
+Manufacturer Part
+WSD60N10GDN56
+JLCPCB Part Class
+
+Unique ID
+ggeb5a1294dec02e1f9
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+U2
+FOOTPRINT
+VQFN-24_L4.0-W4.0-P0.50-TL-EP2.8
+PARTTYPE
+DRV8701PRGER
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+DRV8701PRGER
+Designator
+U2
+Symbol
+DRV8701PRGET
+Device
+DRV8701PRGER
+Supplier
+LCSC
+Supplier Part
+C114178
+Manufacturer
+Texas Instruments
+Manufacturer Part
+DRV8701PRGER
+JLCPCB Part Class
+
+Unique ID
+ggea6ba99fed14e5885
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+Q2
+FOOTPRINT
+TDSON-8_L5.9-W5.2-P1.27-BL-1
+PARTTYPE
+WSD60N10GDN56
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+WSD60N10GDN56
+Designator
+Q2
+Symbol
+AON6226-MS
+Device
+WSD60N10GDN56
+Supplier
+LCSC
+Supplier Part
+C719101
+Manufacturer
+Winsok
+Manufacturer Part
+WSD60N10GDN56
+JLCPCB Part Class
+
+Unique ID
+gge210a0d71fdef7b64
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+Q3
+FOOTPRINT
+TDSON-8_L5.9-W5.2-P1.27-BL-1
+PARTTYPE
+WSD60N10GDN56
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+WSD60N10GDN56
+Designator
+Q3
+Symbol
+AON6226-MS
+Device
+WSD60N10GDN56
+Supplier
+LCSC
+Supplier Part
+C719101
+Manufacturer
+Winsok
+Manufacturer Part
+WSD60N10GDN56
+JLCPCB Part Class
+
+Unique ID
+ggeae4b30bc8a254368
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+Q4
+FOOTPRINT
+TDSON-8_L5.9-W5.2-P1.27-BL-1
+PARTTYPE
+WSD60N10GDN56
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+WSD60N10GDN56
+Designator
+Q4
+Symbol
+AON6226-MS
+Device
+WSD60N10GDN56
+Supplier
+LCSC
+Supplier Part
+C719101
+Manufacturer
+Winsok
+Manufacturer Part
+WSD60N10GDN56
+JLCPCB Part Class
+
+Unique ID
+ggeb3565787b73b989c
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+Q5
+FOOTPRINT
+TDSON-8_L5.9-W5.2-P1.27-BL-1
+PARTTYPE
+WSD60N10GDN56
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+WSD60N10GDN56
+Designator
+Q5
+Symbol
+AON6226-MS
+Device
+WSD60N10GDN56
+Supplier
+LCSC
+Supplier Part
+C719101
+Manufacturer
+Winsok
+Manufacturer Part
+WSD60N10GDN56
+JLCPCB Part Class
+
+Unique ID
+ggeba9a4d1bd1ca3e71
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+Q6
+FOOTPRINT
+TDSON-8_L5.9-W5.2-P1.27-BL-1
+PARTTYPE
+WSD60N10GDN56
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+WSD60N10GDN56
+Designator
+Q6
+Symbol
+AON6226-MS
+Device
+WSD60N10GDN56
+Supplier
+LCSC
+Supplier Part
+C719101
+Manufacturer
+Winsok
+Manufacturer Part
+WSD60N10GDN56
+JLCPCB Part Class
+
+Unique ID
+gge284200f3a5c1c94c
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+Q7
+FOOTPRINT
+TDSON-8_L5.9-W5.2-P1.27-BL-1
+PARTTYPE
+WSD60N10GDN56
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+WSD60N10GDN56
+Designator
+Q7
+Symbol
+AON6226-MS
+Device
+WSD60N10GDN56
+Supplier
+LCSC
+Supplier Part
+C719101
+Manufacturer
+Winsok
+Manufacturer Part
+WSD60N10GDN56
+JLCPCB Part Class
+
+Unique ID
+gge7bd09eb8cb050579
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+Q8
+FOOTPRINT
+TDSON-8_L5.9-W5.2-P1.27-BL-1
+PARTTYPE
+WSD60N10GDN56
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+WSD60N10GDN56
+Designator
+Q8
+Symbol
+AON6226-MS
+Device
+WSD60N10GDN56
+Supplier
+LCSC
+Supplier Part
+C719101
+Manufacturer
+Winsok
+Manufacturer Part
+WSD60N10GDN56
+JLCPCB Part Class
+
+Unique ID
+gge69475029b9458d8e
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+RIDRIVE
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603FR-0768KL
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+68kΩ
+Designator
+RIDRIVE
+Symbol
+68kΩ
+Device
+RC0603FR-0768KL
+JLCPCB Part Class
+Extended Part
+Supplier
+LCSC
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+RC0603FR-0768KL
+Supplier Part
+C114633
+Unique ID
+gge8f90734c3d2cf252
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C2
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge4cc37e361690ffbc
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B105KB8NQNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+1uF
+Designator
+C1
+Symbol
+1uF
+Device
+CL10B105KB8NQNC
+Supplier
+LCSC
+Supplier Part
+C5199872
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B105KB8NQNC
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge4571a4909dcfcb18
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B105KB8NQNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+1uF
+Designator
+C4
+Symbol
+1uF
+Device
+CL10B105KB8NQNC
+Supplier
+LCSC
+Supplier Part
+C5199872
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B105KB8NQNC
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeffc57be75b711c77
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C11
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K500NSLJ
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10uF
+Designator
+C11
+Symbol
+10uF
+Device
+HGC0805R5106K500NSLJ
+Supplier
+LCSC
+Supplier Part
+C22367830
+Manufacturer
+Chinocera(华瓷)
+Manufacturer Part
+HGC0805R5106K500NSLJ
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge851573f3bc8de74b
+Description
+
+Origin 3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10kΩ
+Designator
+R3
+Symbol
+10kΩ
+Device
+RK73H1JTTD1002F
+Supplier
+LCSC
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Part
+C130232
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggee0f0f85094786dd8
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F1003TS
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100kΩ
+Designator
+R5
+Symbol
+100kΩ
+Device
+FRC0603F1003TS
+Supplier
+LCSC
+Supplier Part
+C2906980
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F1003TS
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge7f4ff4b80e85f817
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R10
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF9101T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+9.1kΩ
+Designator
+R10
+Symbol
+9.1kΩ
+Device
+0603WAF9101T5E
+Supplier
+LCSC
+Supplier Part
+C23260
+Manufacturer
+UNI-ROYAL
+Manufacturer Part
+0603WAF9101T5E
+JLCPCB Part Class
+
+Unique ID
+gge2c679fcdc3c0e01e
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+U7
+FOOTPRINT
+LQFP-100_L14.0-W14.0-P0.50-LS16.0-BL
+PARTTYPE
+STM32F107VCT6
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+STM32F107VCT6
+Designator
+U7
+Symbol
+STM32F107VCT6
+Device
+STM32F107VCT6
+Supplier
+LCSC
+Manufacturer
+ST(意法半导体)
+Manufacturer Part
+STM32F107VCT6
+Supplier Part
+C8315
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge582e1622ac82f654
+Description
+
+subpart_no
+1
+Origin 3D Model Title
+LQFP-100_L14.0-W14.0-H1.4-LS16.0-P0.50
+
+*
+]
+[
+DESIGNATOR
+U8
+FOOTPRINT
+VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL
+PARTTYPE
+INA381A1IDGSR
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+INA381A1IDGSR
+Designator
+U8
+Symbol
+INA381A1IDGSR
+Device
+INA381A1IDGSR
+Supplier
+LCSC
+Supplier Part
+C1849472
+Manufacturer
+TI(德州仪器)
+Manufacturer Part
+INA381A1IDGSR
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge9c065b3894e3ef24
+Description
+
+Origin 3D Model Title
+VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50
+
+*
+]
+[
+DESIGNATOR
+C18
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C18
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeb6dd8d2e0ce23f35
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+R14
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10kΩ
+Designator
+R14
+Symbol
+10kΩ
+Device
+RK73H1JTTD1002F
+Supplier
+LCSC
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Part
+C130232
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggee8306db735db15b3
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+C19
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B103KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10nF
+Designator
+C19
+Symbol
+10nF
+Device
+CL10B103KB8NNNC
+Supplier
+LCSC
+Manufacturer Part
+CL10B103KB8NNNC
+Manufacturer
+SAMSUNG(三星)
+Supplier Part
+C1589
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge9d69eb7e238cd6b2
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+U1
+FOOTPRINT
+SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR
+PARTTYPE
+AT24C02CM5/TR
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+AT24C02CM5/TR
+Designator
+U1
+Symbol
+AT24C02CM5/TR
+Device
+AT24C02CM5/TR
+Supplier
+LCSC
+Supplier Part
+C7432363
+Manufacturer
+HGSEMI(华冠)
+Manufacturer Part
+AT24C02CM5/TR
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge5fbd443e285542e8
+Description
+
+Origin 3D Model Title
+SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR
+
+*
+]
+[
+DESIGNATOR
+R13
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10kΩ
+Designator
+R13
+Symbol
+10kΩ
+Device
+RK73H1JTTD1002F
+Supplier
+LCSC
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Part
+C130232
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge5dfd9bdf7329385f
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R15
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10kΩ
+Designator
+R15
+Symbol
+10kΩ
+Device
+RK73H1JTTD1002F
+Supplier
+LCSC
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Part
+C130232
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeda222796196698f8
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+C5
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C5
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge0bc2d84cea16717b
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C6
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C6
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge8e6e9341760be4dd
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C12
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C12
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggec194c390423c4231
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C20
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C20
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge2f45d52689b79c04
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C21
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C21
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge67d18c80bbe67661
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C22
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C22
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge94fdffe6fbd3b3f1
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C23
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C23
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggec6961804b1c6441d
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C27
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C27
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge014fe703d995edf5
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C24
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B105KB8NQNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+1uF
+Designator
+C24
+Symbol
+1uF
+Device
+CL10B105KB8NQNC
+Supplier
+LCSC
+Supplier Part
+C5199872
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B105KB8NQNC
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggef375343b643ea558
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+L3
+FOOTPRINT
+L0603
+PARTTYPE
+GZ1608D601TF
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+600Ω@100MHz
+Designator
+L3
+Symbol
+BLM18KG601SZ1D
+Device
+GZ1608D601TF
+Supplier
+LCSC
+Supplier Part
+C1002
+Manufacturer
+Sunlord
+Manufacturer Part
+GZ1608D601TF
+JLCPCB Part Class
+
+Unique ID
+gged0878f75e55219ab
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C25
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A106MA8NRNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10uF
+Designator
+C25
+Symbol
+10uF
+Device
+CL10A106MA8NRNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A106MA8NRNC
+Supplier Part
+C96446
+JLCPCB Part Class
+Basic Part
+Unique ID
+gge47d6e56aefbe05e8
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+R16
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603FR-071ML
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+1MΩ
+Designator
+R16
+Symbol
+1MΩ
+Device
+RC0603FR-071ML
+Supplier
+LCSC
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+RC0603FR-071ML
+Supplier Part
+C105578
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge166e42d1ecde2ffd
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+C26
+FOOTPRINT
+C0603
+PARTTYPE
+CL10C220JB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+22pF
+Designator
+C26
+Symbol
+22pF
+Device
+CL10C220JB8NNNC
+Supplier
+LCSC
+Manufacturer Part
+CL10C220JB8NNNC
+Manufacturer
+SAMSUNG(三星)
+Supplier Part
+C1653
+JLCPCB Part Class
+Basic Part
+Unique ID
+ggee740f3b9ce5a6f14
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C28
+FOOTPRINT
+C0603
+PARTTYPE
+CL10C220JB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+22pF
+Designator
+C28
+Symbol
+22pF
+Device
+CL10C220JB8NNNC
+Supplier
+LCSC
+Manufacturer Part
+CL10C220JB8NNNC
+Manufacturer
+SAMSUNG(三星)
+Supplier Part
+C1653
+JLCPCB Part Class
+Basic Part
+Unique ID
+gge4e54488e123781af
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+U4
+FOOTPRINT
+CRYSTAL-SMD_L5.0-W3.2-1
+PARTTYPE
+NX5032GA-8MHZ-EXS00A-CG07039
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+8MHz
+Designator
+U4
+Symbol
+8MHz
+Device
+NX5032GA-8MHZ-EXS00A-CG07039
+Supplier
+LCSC
+Supplier Part
+C1986270
+Manufacturer
+NDK
+Manufacturer Part
+NX5032GA-8MHZ-EXS00A-CG07039
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge473febbeee53bfe1
+Description
+
+Origin 3D Model Title
+CRYSTAL-SMD_L5.0-W3.2
+
+*
+]
+[
+DESIGNATOR
+R20
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10kΩ
+Designator
+R20
+Symbol
+10kΩ
+Device
+RK73H1JTTD1002F
+Supplier
+LCSC
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Part
+C130232
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge6877b45b32751ebf
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+C29
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C29
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggece096e861ee7e28c
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C30
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C30
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge5945384e02cd1f7b
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R21
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10kΩ
+Designator
+R21
+Symbol
+10kΩ
+Device
+RK73H1JTTD1002F
+Supplier
+LCSC
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Part
+C130232
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeafa38a759b5daa26
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R31
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10kΩ
+Designator
+R31
+Symbol
+10kΩ
+Device
+RK73H1JTTD1002F
+Supplier
+LCSC
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Part
+C130232
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge4a292d0e40c990f1
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R4
+FOOTPRINT
+R0603
+PARTTYPE
+KNTC0603/10KJ3950
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+KNTC0603/10KJ3950
+Designator
+R4
+Symbol
+KNTC0603/10KJ3950
+Device
+KNTC0603/10KJ3950
+Supplier
+LCSC
+Supplier Part
+C20612968
+Manufacturer
+KUU
+Manufacturer Part
+KNTC0603/10KJ3950
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge91666543c1e9eea6
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+C35
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K500NSLJ
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10uF
+Designator
+C35
+Symbol
+10uF
+Device
+HGC0805R5106K500NSLJ
+Supplier
+LCSC
+Supplier Part
+C22367830
+Manufacturer
+Chinocera(华瓷)
+Manufacturer Part
+HGC0805R5106K500NSLJ
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge5124c0ebef35646f
+Description
+
+Origin 3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+C37
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K500NSLJ
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10uF
+Designator
+C37
+Symbol
+10uF
+Device
+HGC0805R5106K500NSLJ
+Supplier
+LCSC
+Supplier Part
+C22367830
+Manufacturer
+Chinocera(华瓷)
+Manufacturer Part
+HGC0805R5106K500NSLJ
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge9d83d9805cfd23d8
+Description
+
+Origin 3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+U9
+FOOTPRINT
+CAP-TH_BD16.0-P7.50-D1.2-FD
+PARTTYPE
+ERS1HM102L25OT
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+1000uF
+Designator
+U9
+Symbol
+470uF
+Device
+ERS1HM102L25OT
+Supplier
+LCSC
+Supplier Part
+C106656
+Manufacturer
+AISHI(艾华集团)
+Manufacturer Part
+ERS1HM102L25OT
+JLCPCB Part Class
+
+Unique ID
+gge57652f17ae22396f
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+U10
+FOOTPRINT
+CAP-TH_BD16.0-P7.50-D1.2-FD
+PARTTYPE
+ERS1HM102L25OT
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+1000uF
+Designator
+U10
+Symbol
+470uF
+Device
+ERS1HM102L25OT
+Supplier
+LCSC
+Supplier Part
+C106656
+Manufacturer
+AISHI(艾华集团)
+Manufacturer Part
+ERS1HM102L25OT
+JLCPCB Part Class
+
+Unique ID
+gge6eb811055201c912
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+U11
+FOOTPRINT
+CAP-TH_BD16.0-P7.50-D1.2-FD
+PARTTYPE
+ERS1HM102L25OT
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+1000uF
+Designator
+U11
+Symbol
+470uF
+Device
+ERS1HM102L25OT
+Supplier
+LCSC
+Supplier Part
+C106656
+Manufacturer
+AISHI(艾华集团)
+Manufacturer Part
+ERS1HM102L25OT
+JLCPCB Part Class
+
+Unique ID
+gge55088eeaf40824c6
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+U12
+FOOTPRINT
+CAP-TH_BD16.0-P7.50-D1.2-FD
+PARTTYPE
+ERS1HM102L25OT
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+1000uF
+Designator
+U12
+Symbol
+470uF
+Device
+ERS1HM102L25OT
+Supplier
+LCSC
+Supplier Part
+C106656
+Manufacturer
+AISHI(艾华集团)
+Manufacturer Part
+ERS1HM102L25OT
+JLCPCB Part Class
+
+Unique ID
+gge0a7d3e51ac33fd6c
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+D2
+FOOTPRINT
+SMC_L6.9-W5.8-LS7.9-RD
+PARTTYPE
+SMCJ24A
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+SMCJ24A
+Designator
+D2
+Symbol
+SMCJ58A
+Device
+SMCJ24A
+Supplier
+LCSC
+Supplier Part
+C224045
+Manufacturer
+Littelfuse
+Manufacturer Part
+SMCJ24A
+JLCPCB Part Class
+
+Unique ID
+ggefdf6f69ea1535081
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R30
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10kΩ
+Designator
+R30
+Symbol
+10kΩ
+Device
+RK73H1JTTD1002F
+Supplier
+LCSC
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Part
+C130232
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggec6b10fab737a80f9
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+F2
+FOOTPRINT
+FUSE-SMD_L6.1-W2.6
+PARTTYPE
+BSMD2410C-2300T
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+BSMD2410C-2300T
+Designator
+F2
+Symbol
+BSMD2410C-2300T
+Device
+BSMD2410C-2300T
+Supplier
+LCSC
+Supplier Part
+C49305068
+Manufacturer
+BHFUSE(佰宏)
+Manufacturer Part
+BSMD2410C-2300T
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggefa3653f6332acce2
+Description
+
+Origin 3D Model Title
+FUSE-SMD_L6.1-W2.6-H2.6
+
+*
+]
+[
+DESIGNATOR
+C7
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A106MA8NRNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10uF
+Designator
+C7
+Symbol
+10uF
+Device
+CL10A106MA8NRNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A106MA8NRNC
+Supplier Part
+C96446
+JLCPCB Part Class
+Basic Part
+Unique ID
+ggee9592266f727d2a4
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F5101TS
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+5.1kΩ
+Designator
+R1
+Symbol
+5.1kΩ
+Device
+FRC0603F5101TS
+Supplier
+LCSC
+Supplier Part
+C2907044
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F5101TS
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge664ec07cd8f2d0c2
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R26
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F5101TS
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+5.1kΩ
+Designator
+R26
+Symbol
+5.1kΩ
+Device
+FRC0603F5101TS
+Supplier
+LCSC
+Supplier Part
+C2907044
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F5101TS
+JLCPCB Part Class
+Extended Part
+Unique ID
+gged5acaf5fa556aaaf
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+D4
+FOOTPRINT
+SOD-123FL_L2.7-W1.8-LS3.8-RD
+PARTTYPE
+DS210W
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+DS210W
+Designator
+D4
+Symbol
+DS210W
+Device
+DS210W
+Supplier
+LCSC
+Supplier Part
+C116100
+Manufacturer
+晶导微电子
+Manufacturer Part
+DS210W
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge225040781bcf9347
+Description
+
+Origin 3D Model Title
+SOD-123FL_L2.8-W1.8-H1.1-LS3.6
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B105KB8NQNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+1uF
+Designator
+C3
+Symbol
+1uF
+Device
+CL10B105KB8NQNC
+Supplier
+LCSC
+Supplier Part
+C5199872
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B105KB8NQNC
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeef0159ae99d729f9
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+R7
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F1003TS
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100kΩ
+Designator
+R7
+Symbol
+100kΩ
+Device
+FRC0603F1003TS
+Supplier
+LCSC
+Supplier Part
+C2906980
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F1003TS
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggee95112db30f041af
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+U15
+FOOTPRINT
+SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR
+PARTTYPE
+LV2862XLVDDCR
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+LV2862XLVDDCR
+Designator
+U15
+Symbol
+LV2862XLVDDCR
+Device
+LV2862XLVDDCR
+Supplier
+LCSC
+Supplier Part
+C3200285
+Manufacturer
+TI(德州仪器)
+Manufacturer Part
+LV2862XLVDDCR
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeb526f4a0c77c9ec0
+Description
+
+Origin 3D Model Title
+SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95
+
+*
+]
+[
+DESIGNATOR
+C15
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K500NSLJ
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10uF
+Designator
+C15
+Symbol
+10uF
+Device
+HGC0805R5106K500NSLJ
+Supplier
+LCSC
+Supplier Part
+C22367830
+Manufacturer
+Chinocera(华瓷)
+Manufacturer Part
+HGC0805R5106K500NSLJ
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggec7a5edb0e07275ca
+Description
+
+Origin 3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+R8
+FOOTPRINT
+R0603
+PARTTYPE
+ERJPA3F3302V
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+33kΩ
+Designator
+R8
+Symbol
+33kΩ
+Device
+ERJPA3F3302V
+Supplier
+LCSC
+Supplier Part
+C441929
+Manufacturer
+PANASONIC(松下)
+Manufacturer Part
+ERJPA3F3302V
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggec07c37345faa342f
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R36
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10kΩ
+Designator
+R36
+Symbol
+10kΩ
+Device
+RK73H1JTTD1002F
+Supplier
+LCSC
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Part
+C130232
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeb30a76d110678a97
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+D1
+FOOTPRINT
+SOD-123FL_L2.7-W1.8-LS3.8-RD
+PARTTYPE
+DS210W
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+DS210W
+Designator
+D1
+Symbol
+DS210W
+Device
+DS210W
+Supplier
+LCSC
+Supplier Part
+C116100
+Manufacturer
+晶导微电子
+Manufacturer Part
+DS210W
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge273df48a99925d5e
+Description
+
+Origin 3D Model Title
+SOD-123FL_L2.8-W1.8-H1.1-LS3.6
+
+*
+]
+[
+DESIGNATOR
+C8
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B103KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10nF
+Designator
+C8
+Symbol
+10nF
+Device
+CL10B103KB8NNNC
+Supplier
+LCSC
+Manufacturer Part
+CL10B103KB8NNNC
+Manufacturer
+SAMSUNG(三星)
+Supplier Part
+C1589
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge4251df009a8a0c2e
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+D7
+FOOTPRINT
+SMC_L6.9-W5.9-LS7.9-RD
+PARTTYPE
+SMCJ33A
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+SMCJ33A
+Designator
+D7
+Symbol
+SMCJ33A
+Device
+SMCJ33A
+Supplier
+LCSC
+Supplier Part
+C224049
+Manufacturer
+Littelfuse(美国力特)
+Manufacturer Part
+SMCJ33A
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggea9d4f00d2fc4e064
+Description
+
+Origin 3D Model Title
+SMC_L6.9-W5.9-LS7.9-RD
+
+*
+]
+[
+DESIGNATOR
+C10
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100nF
+Designator
+C10
+Symbol
+100nF
+Device
+CL10B104KB8NNNC
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Part
+C1591
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeb07a81c2264bf39a
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+D3
+FOOTPRINT
+SMC_L6.9-W5.8-LS7.9-RD
+PARTTYPE
+SMCJ24A
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+SMCJ24A
+Designator
+D3
+Symbol
+SMCJ58A
+Device
+SMCJ24A
+Supplier
+LCSC
+Supplier Part
+C224045
+Manufacturer
+Littelfuse
+Manufacturer Part
+SMCJ24A
+JLCPCB Part Class
+
+Unique ID
+gge0932db9162782742
+Origin 3D Model Title
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C17
+FOOTPRINT
+C0805
+PARTTYPE
+0805X5R226M160NT
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+22uF
+Designator
+C17
+Symbol
+22uF
+Device
+0805X5R226M160NT
+Supplier
+LCSC
+Supplier Part
+C49326686
+Manufacturer
+AIDE(爱迪电容)
+Manufacturer Part
+0805X5R226M160NT
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge022365424424ec06
+Description
+
+Origin 3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+H1
+FOOTPRINT
+HDR-TH_6P-P2.54-V-M-1
+PARTTYPE
+2.54-1x6P直针
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+Header-Male-2.54_1x6
+Designator
+H1
+Symbol
+Header-Male-2.54_1x6
+Device
+2.54-1x6P直针
+Supplier
+LCSC
+Manufacturer
+BOOMELE(博穆精密)
+Manufacturer Part
+2.54-1x6P直针
+Supplier Part
+C37208
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggebff51d821a24c149
+Description
+
+Origin 3D Model Title
+HDR2.54-M-LI-1X6P
+
+*
+]
+[
+DESIGNATOR
+L4
+FOOTPRINT
+IND-SMD_L6.0-W6.0
+PARTTYPE
+YNR6045-220M
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+22uH
+Designator
+L4
+Symbol
+22uH
+Device
+YNR6045-220M
+Supplier
+LCSC
+Supplier Part
+C341068
+Manufacturer
+YJYCOIN(益嘉源)
+Manufacturer Part
+YNR6045-220M
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggea48803444151c2d7
+Description
+
+Origin 3D Model Title
+IND-SMD_L6.0-W6.0-H4.5
+
+*
+]
+[
+DESIGNATOR
+SW5
+FOOTPRINT
+SW-SMD_L6.0-W3.7-LS8.0
+PARTTYPE
+TS-1107ST-S26
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+TS-1107ST-S26
+Designator
+SW5
+Symbol
+TS-1107ST-S26
+Device
+TS-1107ST-S26
+Supplier
+LCSC
+Supplier Part
+C42420257
+Manufacturer
+JXTCONN(聚兴泰)
+Manufacturer Part
+TS-1107ST-S26
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeac767084fb0f2a70
+Description
+
+Origin 3D Model Title
+SW-SMD_L6.0-W3.7-LS8.0
+
+*
+]
+[
+DESIGNATOR
+C38
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K500NSLJ
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10uF
+Designator
+C38
+Symbol
+10uF
+Device
+HGC0805R5106K500NSLJ
+Supplier
+LCSC
+Supplier Part
+C22367830
+Manufacturer
+Chinocera(华瓷)
+Manufacturer Part
+HGC0805R5106K500NSLJ
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeeef7b80d21f65561
+Description
+
+Origin 3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+R11
+FOOTPRINT
+R0603
+PARTTYPE
+SCR0603F5R6
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+5.6Ω
+Designator
+R11
+Symbol
+5.6Ω
+Device
+SCR0603F5R6
+Supplier
+LCSC
+Supplier Part
+C3016202
+Manufacturer
+VO(翔胜)
+Manufacturer Part
+SCR0603F5R6
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggeaaa26efcb8ea50d6
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R12
+FOOTPRINT
+R0603
+PARTTYPE
+SCR0603F5R6
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+5.6Ω
+Designator
+R12
+Symbol
+5.6Ω
+Device
+SCR0603F5R6
+Supplier
+LCSC
+Supplier Part
+C3016202
+Manufacturer
+VO(翔胜)
+Manufacturer Part
+SCR0603F5R6
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge7bb4558861c4f929
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R35
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10kΩ
+Designator
+R35
+Symbol
+10kΩ
+Device
+RK73H1JTTD1002F
+Supplier
+LCSC
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Part
+C130232
+JLCPCB Part Class
+Extended Part
+Unique ID
+ggedfe48324ff0be4c3
+Description
+
+Origin 3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+D8
+FOOTPRINT
+LED0603-FD
+PARTTYPE
+YLED0603G
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+YLED0603G
+Designator
+D8
+Symbol
+YLED0603G
+Device
+YLED0603G
+Supplier
+LCSC
+Supplier Part
+C19273151
+Manufacturer
+YONGYUTAI(永裕泰)
+Manufacturer Part
+YLED0603G
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge8ee41bd4e4b933fb
+Description
+
+Origin 3D Model Title
+LED0603_Inf
+
+*
+]
+[
+DESIGNATOR
+C9
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B105KB8NQNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+1uF
+Designator
+C9
+Symbol
+1uF
+Device
+CL10B105KB8NQNC
+Supplier
+LCSC
+Supplier Part
+C5199872
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B105KB8NQNC
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge8d495a23e4e88a5e
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C16
+FOOTPRINT
+C0603
+PARTTYPE
+TCC0603X7R103K251CT
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+10nF
+Designator
+C16
+Symbol
+10nF
+Device
+TCC0603X7R103K251CT
+Supplier
+LCSC
+Supplier Part
+C282517
+Manufacturer
+CCTC(三环)
+Manufacturer Part
+TCC0603X7R103K251CT
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge5fe0831074590931
+Description
+
+Origin 3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+H2
+FOOTPRINT
+HDR-TH_3P-P2.54-V-M-1
+PARTTYPE
+2.54-1*3P针
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+UART4
+Designator
+H2
+Symbol
+UART4
+Device
+2.54-1*3P针
+Supplier
+LCSC
+Manufacturer
+BOOMELE(博穆精密)
+Manufacturer Part
+2.54-1*3P针
+Supplier Part
+C49257
+JLCPCB Part Class
+Extended Part
+Unique ID
+gge54dc95ae64db93c5
+Description
+
+Origin 3D Model Title
+HDR-M-2.54_1x3
+
+*
+]
+[
+DESIGNATOR
+RSHUNT
+FOOTPRINT
+RES-SMD_L6.4-W3.2-R2512_4X_KELVIN
+PARTTYPE
+FPM253WFR004TM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+4mΩ 1%
+Designator
+RSHUNT
+Symbol
+4mΩ
+Device
+FPM253WFR004TM
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FPM253WFR004TM
+Supplier
+LCSC
+Supplier Part
+C48533612
+Unique ID
+gge3c32de7c7486b629
+Description
+
+
+*
+]
+[
+DESIGNATOR
+X1
+FOOTPRINT
+CONN-TH_KF7.62-2P
+PARTTYPE
+KF7.62-2P
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+KF7.62-2P
+Designator
+X1
+Device
+KF7.62-2P
+Unique ID
+gge1
+Name
+KF7.62-2P 12V IN
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+KEFA(科发)
+Manufacturer Part
+KF7.62-2P
+Supplier
+LCSC
+Supplier Part
+C707824
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Barrier Type
+
+Pitch
+
+Number of Positions or Pins
+
+Mounting Type
+
+Pin Location
+
+Number of Pins
+
+Number of Rows
+
+Number of PINs Per Row
+
+Current Rating
+
+Voltage Rating (Max)
+
+Wire Gauge - AWG
+
+Wire Gauge - mm2
+
+Operating Temperature
+
+Color
+
+Description
+
+3D Model Title
+CONN-TH_KF7.62-2P
+
+*
+]
+[
+DESIGNATOR
+X2
+FOOTPRINT
+CONN-TH_KF7.62-2P
+PARTTYPE
+KF7.62-2P
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+KF7.62-2P
+Designator
+X2
+Device
+KF7.62-2P
+Unique ID
+gge2
+Name
+KF7.62-2P MOTOR
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+KEFA(科发)
+Manufacturer Part
+KF7.62-2P
+Supplier
+LCSC
+Supplier Part
+C707824
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Barrier Type
+
+Pitch
+
+Number of Positions or Pins
+
+Mounting Type
+
+Pin Location
+
+Number of Pins
+
+Number of Rows
+
+Number of PINs Per Row
+
+Current Rating
+
+Voltage Rating (Max)
+
+Wire Gauge - AWG
+
+Wire Gauge - mm2
+
+Operating Temperature
+
+Color
+
+Description
+
+3D Model Title
+CONN-TH_KF7.62-2P
+
+*
+]
+[
+DESIGNATOR
+F1
+FOOTPRINT
+FUSE-TH_L22.6-W9.0
+PARTTYPE
+5x20 BLX-A型 保险丝支架 XC-7
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+5x20 holder, fuse 1.5A F
+Designator
+F1
+Symbol
+5x20 BLX-Atype Fuse holder XC-7
+Device
+5x20 BLX-A型 保险丝支架 XC-7
+Unique ID
+gge3
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+xcfuse(旭程)
+Manufacturer Part
+5x20 BLX-A型 保险丝支架 XC-7
+Supplier
+LCSC
+Supplier Part
+C3131
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Fuseholder Type
+
+Number of Circuits
+
+Voltage Rating
+
+Current Rating
+
+Fuse Type
+
+Fuse Diameter (φD)
+
+Fuse Length
+
+Description
+
+3D Model Title
+FUSE-TH_L22.6-W9.0
+
+*
+]
+[
+DESIGNATOR
+R47
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1000T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF1000T5E
+Designator
+R47
+Device
+0603WAF1000T5E
+Unique ID
+gge7
+Name
+100Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1000T5E
+Supplier
+LCSC
+Supplier Part
+C22775
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Overload Voltage (Max)
+
+Temperature Coefficient
+
+Operating Temperature Range
+
+Description
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R50
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F1003TS
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+FRC0603F1003TS
+Designator
+R50
+Device
+FRC0603F1003TS
+Unique ID
+gge8
+Name
+100kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F1003TS
+Supplier
+LCSC
+Supplier Part
+C2906980
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R48
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1000T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF1000T5E
+Designator
+R48
+Device
+0603WAF1000T5E
+Unique ID
+gge11
+Name
+100Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1000T5E
+Supplier
+LCSC
+Supplier Part
+C22775
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Overload Voltage (Max)
+
+Temperature Coefficient
+
+Operating Temperature Range
+
+Description
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R51
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F1003TS
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+FRC0603F1003TS
+Designator
+R51
+Device
+FRC0603F1003TS
+Unique ID
+gge12
+Name
+100kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F1003TS
+Supplier
+LCSC
+Supplier Part
+C2906980
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+Q11
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+AO3422
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+2N7002
+Designator
+Q11
+Device
+AO3422
+Unique ID
+gge21
+Name
+AO3422
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+AOS
+Manufacturer Part
+AO3422
+Supplier
+LCSC
+Supplier Part
+C37130
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Number
+
+Drain to Source Voltage
+
+Current - Continuous Drain(Id)
+
+RDS(on)
+
+Pd - Power Dissipation
+
+Gate Threshold Voltage (Vgs(th))
+
+Gate Charge(Qg)
+
+Input Capacitance(Ciss)
+
+Reverse Transfer Capacitance (Crss@Vds)
+
+Operating Temperature
+
+Configuration
+
+Type
+
+Output Capacitance(Coss)
+
+Vgs
+
+Description
+
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+
+*
+]
+[
+DESIGNATOR
+R52
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F0000T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0805W8F0000T5E
+Designator
+R52
+Device
+0805W8F0000T5E
+Unique ID
+gge22
+Name
+0Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F0000T5E
+Supplier
+LCSC
+Supplier Part
+C17477
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+
+*
+]
+[
+DESIGNATOR
+Q12
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+AO3422
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+2N7002
+Designator
+Q12
+Device
+AO3422
+Unique ID
+gge23
+Name
+AO3422
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+AOS
+Manufacturer Part
+AO3422
+Supplier
+LCSC
+Supplier Part
+C37130
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Number
+
+Drain to Source Voltage
+
+Current - Continuous Drain(Id)
+
+RDS(on)
+
+Pd - Power Dissipation
+
+Gate Threshold Voltage (Vgs(th))
+
+Gate Charge(Qg)
+
+Input Capacitance(Ciss)
+
+Reverse Transfer Capacitance (Crss@Vds)
+
+Operating Temperature
+
+Configuration
+
+Type
+
+Output Capacitance(Coss)
+
+Vgs
+
+Description
+
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+
+*
+]
+[
+DESIGNATOR
+R53
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F0000T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0805W8F0000T5E
+Designator
+R53
+Device
+0805W8F0000T5E
+Unique ID
+gge24
+Name
+0Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F0000T5E
+Supplier
+LCSC
+Supplier Part
+C17477
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+
+*
+]
+[
+DESIGNATOR
+C39
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10B104KB8NNNC
+Designator
+C39
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Value
+
+Supplier Part
+C1591
+JLCPCB Part Class
+
+Device
+CL10B104KB8NNNC
+Unique ID
+gge27
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+
+Supplier Footprint
+
+Datasheet
+
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+X3
+FOOTPRINT
+CONN-TH_DB125-2.54-6P-GN
+PARTTYPE
+DB125-2.54-6P-GN-S
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+DB125-2.54-6P-GN
+Designator
+X3
+Device
+DB125-2.54-6P-GN-S
+Unique ID
+gge19
+Name
+DB125-2.54-6P BUTTONS
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+DORABO(地博电气)
+Manufacturer Part
+DB125-2.54-6P-GN-S
+Supplier
+LCSC
+Supplier Part
+C918124
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Number of Positions or Pins
+
+Pitch
+
+Color
+
+Mounting Type
+
+Number of Pins
+
+Number of Rows
+
+Number of PINs Per Row
+
+Screw Specification
+
+Current Rating
+
+Voltage Rating (Max)
+
+Wire Gauge - AWG
+
+Wire Gauge - mm2
+
+Operating Temperature
+
+Height Above Board
+
+Description
+
+3D Model Title
+CONN-TH_DB125-2.54-6P-GN
+
+*
+]
+[
+DESIGNATOR
+X4
+FOOTPRINT
+CONN-TH_DB125-2.54-3P-GN
+PARTTYPE
+DB125-2.54-3P-GN-S
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+DB125-2.54-3P-GN
+Designator
+X4
+Device
+DB125-2.54-3P-GN-S
+Unique ID
+gge20
+Name
+DB125-2.54-3P POT
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+DORABO(地博电气)
+Manufacturer Part
+DB125-2.54-3P-GN-S
+Supplier
+LCSC
+Supplier Part
+C918121
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Number of Positions or Pins
+
+Pitch
+
+Color
+
+Mounting Type
+
+Number of Pins
+
+Number of Rows
+
+Number of PINs Per Row
+
+Screw Specification
+
+Current Rating
+
+Voltage Rating (Max)
+
+Wire Gauge - AWG
+
+Wire Gauge - mm2
+
+Operating Temperature
+
+Height Above Board
+
+Description
+
+3D Model Title
+CONN-TH_DB125-2.54-3P-GN
+
+*
+]
+[
+DESIGNATOR
+C40
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10B104KB8NNNC
+Designator
+C40
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Value
+
+Supplier Part
+C1591
+JLCPCB Part Class
+
+Device
+CL10B104KB8NNNC
+Unique ID
+gge28
+LCSC Part Name
+
+Supplier Footprint
+
+Datasheet
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C42
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K500NSLJ
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+HGC0805R5106K500NSLJ
+Designator
+C42
+Device
+HGC0805R5106K500NSLJ
+Unique ID
+gge30
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+Chinocera(华瓷)
+Manufacturer Part
+HGC0805R5106K500NSLJ
+Supplier
+LCSC
+Supplier Part
+C22367830
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+C43
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K500NSLJ
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+HGC0805R5106K500NSLJ
+Designator
+C43
+Device
+HGC0805R5106K500NSLJ
+Unique ID
+gge31
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+Chinocera(华瓷)
+Manufacturer Part
+HGC0805R5106K500NSLJ
+Supplier
+LCSC
+Supplier Part
+C22367830
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+C44
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K500NSLJ
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+HGC0805R5106K500NSLJ
+Designator
+C44
+Device
+HGC0805R5106K500NSLJ
+Unique ID
+gge32
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+Chinocera(华瓷)
+Manufacturer Part
+HGC0805R5106K500NSLJ
+Supplier
+LCSC
+Supplier Part
+C22367830
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+C45
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K500NSLJ
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+HGC0805R5106K500NSLJ
+Designator
+C45
+Device
+HGC0805R5106K500NSLJ
+Unique ID
+gge33
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+Chinocera(华瓷)
+Manufacturer Part
+HGC0805R5106K500NSLJ
+Supplier
+LCSC
+Supplier Part
+C22367830
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+F3
+FOOTPRINT
+F1206
+PARTTYPE
+BSMD1206-010-60V
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+BSMD1206-010-60V
+Designator
+F3
+Device
+BSMD1206-010-60V
+Unique ID
+gge34
+Name
+PTC 0.1A 60V
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+BHFUSE(佰宏)
+Manufacturer Part
+BSMD1206-010-60V
+Supplier
+LCSC
+Supplier Part
+C883116
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Voltage - Max
+
+Current - Max
+
+Hold Current
+
+Trip Current
+
+Power Dissipation
+
+Resistance - Initial (Ri) (Min)
+
+Resistance - Post Trip (R1) (Max)
+
+Time to Trip(Max)
+
+Operating Temperature
+
+Length
+
+Width
+
+Height
+
+Pitch
+
+Description
+
+3D Model Title
+F1206_L3.2-W1.7-H0.6
+
+*
+]
+[
+DESIGNATOR
+C41
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B105KB8NQNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10B105KB8NQNC
+Designator
+C41
+Device
+CL10B105KB8NQNC
+Unique ID
+gge35
+Name
+1uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B105KB8NQNC
+Supplier
+LCSC
+Supplier Part
+C5199872
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+R46
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+RK73H1JTTD1002F
+Designator
+R46
+Device
+RK73H1JTTD1002F
+Unique ID
+gge36
+Name
+10kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier
+LCSC
+Supplier Part
+C130232
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R49
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1001T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF1001T5E
+Designator
+R49
+Device
+0603WAF1001T5E
+Unique ID
+gge37
+LCSC Part Name
+
+Supplier Part
+C21190
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1001T5E
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Name
+1kΩ
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+D9
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+BAT54S
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+BAT54S_C266597
+Designator
+D9
+Device
+BAT54S
+Unique ID
+gge38
+Name
+BAT54S
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+BORN(伯恩半导体)
+Manufacturer Part
+BAT54S
+Supplier
+LCSC
+Supplier Part
+C266597
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Diode Configuration
+
+Voltage - Forward(Vf@If)
+
+Voltage - DC Reverse(Vr)
+
+Current - Rectified
+
+Reverse Leakage Current (Ir)
+
+Non-Repetitive Peak Forward Surge Current
+
+Description
+
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+
+*
+]
+[
+DESIGNATOR
+D10
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+BAT54S
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+BAT54S_C266597
+Designator
+D10
+Device
+BAT54S
+Unique ID
+gge39
+Name
+BAT54S
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+BORN(伯恩半导体)
+Manufacturer Part
+BAT54S
+Supplier
+LCSC
+Supplier Part
+C266597
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Diode Configuration
+
+Voltage - Forward(Vf@If)
+
+Voltage - DC Reverse(Vr)
+
+Current - Rectified
+
+Reverse Leakage Current (Ir)
+
+Non-Repetitive Peak Forward Surge Current
+
+Description
+
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+
+*
+]
+[
+DESIGNATOR
+R54
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F1003TS
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+FRC0603F1003TS
+Designator
+R54
+Device
+FRC0603F1003TS
+Unique ID
+gge40
+LCSC Part Name
+
+Supplier Part
+C2906980
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F1003TS
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Name
+100kΩ
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R44
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF2201T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF2201T5E
+Designator
+R44
+Device
+0603WAF2201T5E
+Unique ID
+gge41
+Name
+2.2kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF2201T5E
+Supplier
+LCSC
+Supplier Part
+C4190
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R45
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF2201T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF2201T5E
+Designator
+R45
+Device
+0603WAF2201T5E
+Unique ID
+gge42
+Name
+2.2kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF2201T5E
+Supplier
+LCSC
+Supplier Part
+C4190
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+F4
+FOOTPRINT
+F1206
+PARTTYPE
+BSMD1206C-1100T
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+BSMD1206C-1100T
+Designator
+F4
+Device
+BSMD1206C-1100T
+Unique ID
+gge43
+Name
+1A 72V
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+BHFUSE(佰宏)
+Manufacturer Part
+BSMD1206C-1100T
+Supplier
+LCSC
+Supplier Part
+C41367221
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Current Rating
+
+Voltage Rating (AC)
+
+Voltage Rating (DC)
+
+Operating Temperature
+
+Melting I2t
+
+Interrupt Rating
+
+Length
+
+Width
+
+Description
+
+3D Model Title
+F1206_L3.2-W1.7-H0.6
+
+*
+]
+[
+DESIGNATOR
+R37
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF4700T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF4700T5E
+Designator
+R37
+Device
+0603WAF4700T5E
+Unique ID
+gge44
+Name
+470Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF4700T5E
+Supplier
+LCSC
+Supplier Part
+C23179
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R57
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F1501T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0805W8F1501T5E
+Designator
+R57
+Supplier
+LCSC
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F1501T5E
+Supplier Part
+C4310
+Value
+
+JLCPCB Part Class
+
+Device
+0805W8F1501T5E
+Unique ID
+gge45
+Name
+1.5kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+
+Supplier Footprint
+
+Datasheet
+
+Type
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+
+*
+]
+[
+DESIGNATOR
+R58
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF4700T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF4700T5E
+Designator
+R58
+Device
+0603WAF4700T5E
+Unique ID
+gge46
+Name
+470Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF4700T5E
+Supplier
+LCSC
+Supplier Part
+C23179
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+C46
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10B104KB8NNNC
+Designator
+C46
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Value
+
+Supplier Part
+C1591
+JLCPCB Part Class
+
+Device
+CL10B104KB8NNNC
+Unique ID
+gge47
+LCSC Part Name
+
+Supplier Footprint
+
+Datasheet
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R59
+FOOTPRINT
+R0805
+PARTTYPE
+0805W8F1501T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0805W8F1501T5E
+Designator
+R59
+Supplier
+LCSC
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0805W8F1501T5E
+Supplier Part
+C4310
+Value
+
+JLCPCB Part Class
+
+Device
+0805W8F1501T5E
+Unique ID
+gge48
+Name
+1.5kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+
+Supplier Footprint
+
+Datasheet
+
+Type
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0805_L2.0-W1.3-H0.6
+
+*
+]
+[
+DESIGNATOR
+R60
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF4700T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF4700T5E
+Designator
+R60
+Device
+0603WAF4700T5E
+Unique ID
+gge49
+Name
+470Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF4700T5E
+Supplier
+LCSC
+Supplier Part
+C23179
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+C47
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10B104KB8NNNC
+Designator
+C47
+Supplier
+LCSC
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Value
+
+Supplier Part
+C1591
+JLCPCB Part Class
+
+Device
+CL10B104KB8NNNC
+Unique ID
+gge50
+LCSC Part Name
+
+Supplier Footprint
+
+Datasheet
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Name
+100nF
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R55
+FOOTPRINT
+R1206
+PARTTYPE
+1206W4F6200T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+1206W4F6200T5E
+Designator
+R55
+Device
+1206W4F6200T5E
+Unique ID
+gge51
+Name
+620Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+1206W4F6200T5E
+Supplier
+LCSC
+Supplier Part
+C17973
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R1206_L3.2-W1.6-H0.6
+
+*
+]
+[
+DESIGNATOR
+R56
+FOOTPRINT
+R1206
+PARTTYPE
+1206W4F6200T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+1206W4F6200T5E
+Designator
+R56
+Device
+1206W4F6200T5E
+Unique ID
+gge52
+Name
+620Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+1206W4F6200T5E
+Supplier
+LCSC
+Supplier Part
+C17973
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+3D Model Title
+R1206_L3.2-W1.6-H0.6
+
+*
+]
+[
+DESIGNATOR
+D11
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+BAT54S
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+BAT54S_C266597
+Designator
+D11
+Device
+BAT54S
+Unique ID
+gge53
+LCSC Part Name
+
+Supplier Part
+C266597
+Manufacturer
+BORN(伯恩半导体)
+Manufacturer Part
+BAT54S
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+Diode Configuration
+
+Voltage - Forward(Vf@If)
+
+Voltage - DC Reverse(Vr)
+
+Current - Rectified
+
+Reverse Leakage Current (Ir)
+
+Non-Repetitive Peak Forward Surge Current
+
+Name
+BAT54S
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+D12
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+BAT54S
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+BAT54S_C266597
+Designator
+D12
+Device
+BAT54S
+Unique ID
+gge54
+LCSC Part Name
+
+Supplier Part
+C266597
+Manufacturer
+BORN(伯恩半导体)
+Manufacturer Part
+BAT54S
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+Diode Configuration
+
+Voltage - Forward(Vf@If)
+
+Voltage - DC Reverse(Vr)
+
+Current - Rectified
+
+Reverse Leakage Current (Ir)
+
+Non-Repetitive Peak Forward Surge Current
+
+Name
+BAT54S
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+X5
+FOOTPRINT
+CONN-TH_DB125-2.54-3P-GN
+PARTTYPE
+DB125-2.54-3P-GN-S
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+DB125-2.54-3P-GN
+Designator
+X5
+Device
+DB125-2.54-3P-GN-S
+Unique ID
+gge55
+LCSC Part Name
+
+Supplier Part
+C918121
+Manufacturer
+DORABO(地博电气)
+Manufacturer Part
+DB125-2.54-3P-GN-S
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+CONN-TH_DB125-2.54-3P-GN
+Number of Positions or Pins
+
+Pitch
+
+Color
+
+Mounting Type
+
+Number of Pins
+
+Number of Rows
+
+Number of PINs Per Row
+
+Screw Specification
+
+Current Rating
+
+Voltage Rating (Max)
+
+Wire Gauge - AWG
+
+Wire Gauge - mm2
+
+Operating Temperature
+
+Height Above Board
+
+Name
+DB125-2.54-3P E-STOP
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+(
+MOTOR_P 
+Q1-3 WSD60N10GDN56-S Passive 
+Q1-2 WSD60N10GDN56-S Passive 
+Q1-1 WSD60N10GDN56-S Passive 
+U2-23 DRV8701PRGER-SH2 Passive 
+Q2-3 WSD60N10GDN56-S Passive 
+Q2-2 WSD60N10GDN56-S Passive 
+Q2-1 WSD60N10GDN56-S Passive 
+Q3-5 WSD60N10GDN56-D Passive 
+Q4-5 WSD60N10GDN56-D Passive 
+X2-2 KF7.62-2P-2 Passive 
+)
+(
+VCC 
+Q1-5 WSD60N10GDN56-D Passive 
+Q2-5 WSD60N10GDN56-D Passive 
+Q5-5 WSD60N10GDN56-D Passive 
+Q6-5 WSD60N10GDN56-D Passive 
+U9-1 ERS1HM102L25OT-1 Passive 
+U10-1 ERS1HM102L25OT-1 Passive 
+U11-1 ERS1HM102L25OT-1 Passive 
+U12-1 ERS1HM102L25OT-1 Passive 
+D2-1 SMCJ24A-K Passive 
+F2-2 BSMD2410C-2300T-2 Passive 
+D3-1 SMCJ24A-K Passive 
+F1-1 5x20 BLX-A型 保险丝支架 XC-7-1 Passive 
+C42-2 HGC0805R5106K500NSLJ-2 Passive 
+C43-2 HGC0805R5106K500NSLJ-2 Passive 
+C44-2 HGC0805R5106K500NSLJ-2 Passive 
+C45-2 HGC0805R5106K500NSLJ-2 Passive 
+F4-2 BSMD1206C-1100T-2 Passive 
+)
+(
+$2N5 
+Q1-4 WSD60N10GDN56-G Passive 
+U2-24 DRV8701PRGER-GH2 Passive 
+Q2-4 WSD60N10GDN56-G Passive 
+)
+(
+VM_DRV 
+U2-1 DRV8701PRGER-VM Passive 
+C35-2 HGC0805R5106K500NSLJ-2 Passive 
+C37-2 HGC0805R5106K500NSLJ-2 Passive 
+C38-2 HGC0805R5106K500NSLJ-2 Passive 
+C9-1 CL10B105KB8NQNC-1 Passive 
+C40-2 CL10B104KB8NNNC-2 Input   
+F4-1 BSMD1206C-1100T-1 Passive 
+)
+(
+$2N124 
+U2-2 DRV8701PRGER-VCP Passive 
+C9-2 CL10B105KB8NQNC-2 Passive 
+)
+(
+$2N15 
+U2-3 DRV8701PRGER-CPH Passive 
+C2-1 CL10B104KB8NNNC-1 Passive 
+)
+(
+$2N14 
+U2-4 DRV8701PRGER-CPL Passive 
+C2-2 CL10B104KB8NNNC-2 Passive 
+)
+(
+GND 
+U2-5 DRV8701PRGER-GND Passive 
+U2-16 DRV8701PRGER-GND Passive 
+U2-25 DRV8701PRGER-GND Passive 
+C1-2 CL10B105KB8NQNC-2 Passive 
+C4-2 CL10B105KB8NQNC-2 Passive 
+C11-1 HGC0805R5106K500NSLJ-1 Passive 
+R10-1 0603WAF9101T5E-1 Passive 
+U7-10 STM32F107VCT6-VSS_5 Passive 
+U7-19 STM32F107VCT6-VSSA Passive 
+U7-20 STM32F107VCT6-VREF- Passive 
+U7-27 STM32F107VCT6-VSS_4 Passive 
+U7-49 STM32F107VCT6-VSS_1 Passive 
+U7-74 STM32F107VCT6-VSS_2 Passive 
+U7-99 STM32F107VCT6-VSS_3 Passive 
+U8-5 INA381A1IDGSR-GND Passive 
+U8-4 INA381A1IDGSR-RESET Passive 
+C18-1 CL10B104KB8NNNC-1 Passive 
+U1-2 AT24C02CM5/TR-GND Passive 
+U1-5 AT24C02CM5/TR-WP Passive 
+R13-2 RK73H1JTTD1002F-2 Input   
+C5-1 CL10B104KB8NNNC-1 Passive 
+C6-1 CL10B104KB8NNNC-1 Passive 
+C12-2 CL10B104KB8NNNC-2 Passive 
+C20-1 CL10B104KB8NNNC-1 Passive 
+C21-1 CL10B104KB8NNNC-1 Passive 
+C22-1 CL10B104KB8NNNC-1 Passive 
+C23-1 CL10B104KB8NNNC-1 Passive 
+C27-1 CL10B104KB8NNNC-1 Passive 
+C24-2 CL10B105KB8NQNC-2 Passive 
+C25-1 CL10A106MA8NRNC-1 Passive 
+C26-1 CL10C220JB8NNNC-1 Input   
+C28-1 CL10C220JB8NNNC-1 Input   
+C29-1 CL10B104KB8NNNC-1 Passive 
+C30-1 CL10B104KB8NNNC-1 Passive 
+R4-1 KNTC0603/10KJ3950-1 Passive 
+C35-1 HGC0805R5106K500NSLJ-1 Passive 
+C37-1 HGC0805R5106K500NSLJ-1 Passive 
+U9-2 ERS1HM102L25OT-2 Passive 
+U10-2 ERS1HM102L25OT-2 Passive 
+U11-2 ERS1HM102L25OT-2 Passive 
+U12-2 ERS1HM102L25OT-2 Passive 
+D2-2 SMCJ24A-A Passive 
+C7-1 CL10A106MA8NRNC-1 Passive 
+U15-2 LV2862XLVDDCR-GND Passive 
+C15-1 HGC0805R5106K500NSLJ-1 Passive 
+R36-2 RK73H1JTTD1002F-2 Input   
+D1-2 DS210W-A Passive 
+C8-1 CL10B103KB8NNNC-1 Input   
+D7-2 SMCJ33A-A Passive 
+C10-1 CL10B104KB8NNNC-1 Passive 
+D3-2 SMCJ24A-A Passive 
+C17-1 0805X5R226M160NT-1 Passive 
+H1-3 2.54-1x6P直针-3 Input   
+SW5-1 TS-1107ST-S26-1 Passive 
+C38-1 HGC0805R5106K500NSLJ-1 Passive 
+C16-1 TCC0603X7R103K251CT-1 Passive 
+H2-1 2.54-1*3P针-1 Input   
+RSHUNT-2 FPM253WFR004TM-F- Passive 
+X1-2 KF7.62-2P-2 Passive 
+R50-2 FRC0603F1003TS-2 Passive 
+R51-2 FRC0603F1003TS-2 Passive 
+Q11-2 AO3422-S Passive 
+Q12-2 AO3422-S Passive 
+C39-2 CL10B104KB8NNNC-2 Input   
+X3-1 DB125-2.54-6P-GN-S-1 Passive 
+X4-3 DB125-2.54-3P-GN-S-3 Passive 
+C40-1 CL10B104KB8NNNC-1 Input   
+C42-1 HGC0805R5106K500NSLJ-1 Passive 
+C43-1 HGC0805R5106K500NSLJ-1 Passive 
+C44-1 HGC0805R5106K500NSLJ-1 Passive 
+C45-1 HGC0805R5106K500NSLJ-1 Passive 
+C41-1 CL10B105KB8NQNC-1 Passive 
+D9-1 BAT54S-1 Passive 
+D10-1 BAT54S-1 Passive 
+R54-1 FRC0603F1003TS-1 Passive 
+R37-1 0603WAF4700T5E-1 Input   
+R58-2 0603WAF4700T5E-2 Input   
+C46-1 CL10B104KB8NNNC-1 Input   
+R60-2 0603WAF4700T5E-2 Input   
+C47-1 CL10B104KB8NNNC-1 Input   
+D12-1 BAT54S-1 Passive 
+)
+(
+DRVOCP_VREF 
+U2-6 DRV8701PRGER-VREF Passive 
+U7-29 STM32F107VCT6-PA4 Passive 
+)
+(
+$2N10 
+U2-7 DRV8701PRGER-AVDD Passive 
+RIDRIVE-1 RC0603FR-0768KL-1 Input   
+C1-1 CL10B105KB8NQNC-1 Passive 
+)
+(
+$2N19 
+U2-8 DRV8701PRGER-DVDD Passive 
+C4-1 CL10B105KB8NQNC-1 Passive 
+)
+(
+DRV_FAULT# 
+U2-9 DRV8701PRGER-nFAULT Output  
+R3-2 RK73H1JTTD1002F-2 Input   
+U7-53 STM32F107VCT6-PB14 Passive 
+)
+(
+DRV_SNSOUT 
+U2-10 DRV8701PRGER-SNSOUT Output  
+U7-58 STM32F107VCT6-PD11 Passive 
+R30-2 RK73H1JTTD1002F-2 Input   
+)
+(
+$2N9 
+U2-12 DRV8701PRGER-IDRIVE Input   
+RIDRIVE-2 RC0603FR-0768KL-2 Input   
+)
+(
+ESTOP_OK 
+U2-13 DRV8701PRGER-nSLEEP Input   
+U7-3 STM32F107VCT6-PE4 Passive 
+R57-2 0805W8F1501T5E-2 Input   
+R58-1 0603WAF4700T5E-1 Input   
+C46-2 CL10B104KB8NNNC-2 Input   
+D11-3 BAT54S-3 Passive 
+)
+(
+DRV_IN2 
+U2-14 DRV8701PRGER-IN2 Output  
+U7-68 STM32F107VCT6-PA9 Passive 
+)
+(
+DRV_IN1 
+U2-15 DRV8701PRGER-IN1 Output  
+U7-67 STM32F107VCT6-PA8 Passive 
+)
+(
+$2N3 
+U2-17 DRV8701PRGER-GH1 Passive 
+Q5-4 WSD60N10GDN56-G Passive 
+Q6-4 WSD60N10GDN56-G Passive 
+)
+(
+MOTOR_N 
+U2-18 DRV8701PRGER-SH1 Passive 
+Q5-3 WSD60N10GDN56-S Passive 
+Q5-2 WSD60N10GDN56-S Passive 
+Q5-1 WSD60N10GDN56-S Passive 
+Q6-3 WSD60N10GDN56-S Passive 
+Q6-2 WSD60N10GDN56-S Passive 
+Q6-1 WSD60N10GDN56-S Passive 
+Q7-5 WSD60N10GDN56-D Passive 
+Q8-5 WSD60N10GDN56-D Passive 
+X2-1 KF7.62-2P-1 Passive 
+)
+(
+$2N4 
+U2-19 DRV8701PRGER-GL1 Passive 
+Q7-4 WSD60N10GDN56-G Passive 
+Q8-4 WSD60N10GDN56-G Passive 
+)
+(
+SN 
+U2-20 DRV8701PRGER-SN Passive 
+RSHUNT-6 FPM253WFR004TM-S2- Passive 
+)
+(
+SP 
+U2-21 DRV8701PRGER-SP Passive 
+RSHUNT-3 FPM253WFR004TM-S2+ Passive 
+)
+(
+$2N2 
+U2-22 DRV8701PRGER-GL2 Passive 
+Q3-4 WSD60N10GDN56-G Passive 
+Q4-4 WSD60N10GDN56-G Passive 
+)
+(
+$2N13 
+Q3-3 WSD60N10GDN56-S Passive 
+Q3-2 WSD60N10GDN56-S Passive 
+Q3-1 WSD60N10GDN56-S Passive 
+Q4-3 WSD60N10GDN56-S Passive 
+Q4-2 WSD60N10GDN56-S Passive 
+Q4-1 WSD60N10GDN56-S Passive 
+Q7-3 WSD60N10GDN56-S Passive 
+Q7-2 WSD60N10GDN56-S Passive 
+Q7-1 WSD60N10GDN56-S Passive 
+Q8-3 WSD60N10GDN56-S Passive 
+Q8-2 WSD60N10GDN56-S Passive 
+Q8-1 WSD60N10GDN56-S Passive 
+RSHUNT-1 FPM253WFR004TM-F+ Passive 
+)
+(
+VCC2 
+C11-2 HGC0805R5106K500NSLJ-2 Passive 
+R5-2 FRC0603F1003TS-2 Passive 
+D4-1 DS210W-C Passive 
+R7-2 FRC0603F1003TS-2 Passive 
+U15-5 LV2862XLVDDCR-VIN Passive 
+C15-2 HGC0805R5106K500NSLJ-2 Passive 
+F3-1 BSMD1206-010-60V-1 Passive 
+C41-2 CL10B105KB8NQNC-2 Passive 
+)
+(
+3.3V 
+R3-1 RK73H1JTTD1002F-1 Input   
+U7-6 STM32F107VCT6-VBAT Passive 
+U7-11 STM32F107VCT6-VDD_5 Passive 
+U7-28 STM32F107VCT6-VDD_4 Passive 
+U7-50 STM32F107VCT6-VDD_1 Passive 
+U7-75 STM32F107VCT6-VDD_2 Passive 
+U7-100 STM32F107VCT6-VDD_3 Passive 
+U8-2 INA381A1IDGSR-VS+ Passive 
+C18-2 CL10B104KB8NNNC-2 Passive 
+R14-2 RK73H1JTTD1002F-2 Input   
+U1-4 AT24C02CM5/TR-VCC Passive 
+R15-1 RK73H1JTTD1002F-1 Input   
+C5-2 CL10B104KB8NNNC-2 Passive 
+C6-2 CL10B104KB8NNNC-2 Passive 
+C20-2 CL10B104KB8NNNC-2 Passive 
+C21-2 CL10B104KB8NNNC-2 Passive 
+C22-2 CL10B104KB8NNNC-2 Passive 
+C23-2 CL10B104KB8NNNC-2 Passive 
+L3-2 GZ1608D601TF-2 Passive 
+R20-2 RK73H1JTTD1002F-2 Input   
+R21-2 RK73H1JTTD1002F-2 Input   
+R31-2 RK73H1JTTD1002F-2 Input   
+R30-1 RK73H1JTTD1002F-1 Input   
+C7-2 CL10A106MA8NRNC-2 Passive 
+R1-2 FRC0603F5101TS-2 Passive 
+R26-2 FRC0603F5101TS-2 Passive 
+R8-2 ERJPA3F3302V-2 Passive 
+C17-2 0805X5R226M160NT-2 Passive 
+H1-1 2.54-1x6P直针-1 Input   
+L4-2 YNR6045-220M-2 Passive 
+D8-1 YLED0603G-+ Passive 
+R49-1 0603WAF1001T5E-1 Input   
+D9-2 BAT54S-2 Passive 
+D10-2 BAT54S-2 Passive 
+R55-2 1206W4F6200T5E-2 Input   
+R56-2 1206W4F6200T5E-2 Input   
+D11-2 BAT54S-2 Passive 
+D12-2 BAT54S-2 Passive 
+)
+(
+VSENSE 
+R5-1 FRC0603F1003TS-1 Passive 
+R10-2 0603WAF9101T5E-2 Passive 
+U7-26 STM32F107VCT6-PA3 Passive 
+C8-2 CL10B103KB8NNNC-2 Input   
+)
+(
+ESTOP_NO 
+U7-1 STM32F107VCT6-PE2 Passive 
+R59-2 0805W8F1501T5E-2 Input   
+R60-1 0603WAF4700T5E-1 Input   
+C47-2 CL10B104KB8NNNC-2 Input   
+D12-3 BAT54S-3 Passive 
+)
+(
+STOP_LED 
+U7-5 STM32F107VCT6-PE6 Passive 
+R48-1 0603WAF1000T5E-1 Input   
+)
+(
+OSC_IN 
+U7-12 STM32F107VCT6-OSC_IN Passive 
+R16-1 RC0603FR-071ML-1 Input   
+C26-2 CL10C220JB8NNNC-2 Input   
+U4-1 NX5032GA-8MHZ-EXS00A-CG07039-1 Passive 
+)
+(
+OSC_OUT 
+U7-13 STM32F107VCT6-OSC_OUT Passive 
+R16-2 RC0603FR-071ML-2 Input   
+C28-2 CL10C220JB8NNNC-2 Input   
+U4-2 NX5032GA-8MHZ-EXS00A-CG07039-2 Passive 
+)
+(
+NRST 
+U7-14 STM32F107VCT6-NRST Passive 
+R15-2 RK73H1JTTD1002F-2 Input   
+C12-1 CL10B104KB8NNNC-1 Passive 
+H1-5 2.54-1x6P直针-5 Input   
+SW5-2 TS-1107ST-S26-2 Passive 
+)
+(
+VDDA 
+U7-21 STM32F107VCT6-VREF+ Passive 
+U7-22 STM32F107VCT6-VDDA Passive 
+C27-2 CL10B104KB8NNNC-2 Passive 
+C24-1 CL10B105KB8NQNC-1 Passive 
+L3-1 GZ1608D601TF-1 Passive 
+C25-2 CL10A106MA8NRNC-2 Passive 
+)
+(
+POT 
+U7-24 STM32F107VCT6-PA1 Passive 
+C39-1 CL10B104KB8NNNC-1 Input   
+R46-2 RK73H1JTTD1002F-2 Input   
+)
+(
+ISENSE 
+U7-25 STM32F107VCT6-PA2 Passive 
+R35-1 RK73H1JTTD1002F-1 Input   
+C16-2 TCC0603X7R103K251CT-2 Passive 
+)
+(
+OCP_VREF 
+U7-30 STM32F107VCT6-PA5 Passive 
+U8-7 INA381A1IDGSR-CMPREF Passive 
+)
+(
+DRV_TEMP 
+U7-34 STM32F107VCT6-PC5 Passive 
+R31-1 RK73H1JTTD1002F-1 Input   
+R4-2 KNTC0603/10KJ3950-2 Passive 
+C10-2 CL10B104KB8NNNC-2 Passive 
+)
+(
+RUN_LED 
+U7-48 STM32F107VCT6-PB11 Passive 
+R47-1 0603WAF1000T5E-1 Input   
+)
+(
+OCP_INT# 
+U7-51 STM32F107VCT6-PB12 Passive 
+U8-3 INA381A1IDGSR-ALERT# Passive 
+R14-1 RK73H1JTTD1002F-1 Input   
+D11-1 BAT54S-1 Passive 
+)
+(
+RUN_BTN 
+U7-55 STM32F107VCT6-PD8 Passive 
+R20-1 RK73H1JTTD1002F-1 Input   
+C29-2 CL10B104KB8NNNC-2 Passive 
+D9-3 BAT54S-3 Passive 
+R44-2 0603WAF2201T5E-2 Input   
+)
+(
+STOP_BTN 
+U7-56 STM32F107VCT6-PD9 Passive 
+C30-2 CL10B104KB8NNNC-2 Passive 
+R21-1 RK73H1JTTD1002F-1 Input   
+D10-3 BAT54S-3 Passive 
+R45-2 0603WAF2201T5E-2 Input   
+)
+(
+SWDIO 
+U7-72 STM32F107VCT6-PA13 Passive 
+H1-4 2.54-1x6P直针-4 Input   
+)
+(
+SWCLK 
+U7-76 STM32F107VCT6-PA14 Passive 
+H1-2 2.54-1x6P直针-2 Input   
+)
+(
+TX4 
+U7-78 STM32F107VCT6-PC10 Passive 
+H2-3 2.54-1*3P针-3 Input   
+)
+(
+RX4 
+U7-79 STM32F107VCT6-PC11 Passive 
+H2-2 2.54-1*3P针-2 Input   
+)
+(
+SWO 
+U7-89 STM32F107VCT6-PB3 Passive 
+H1-6 2.54-1x6P直针-6 Input   
+)
+(
+BOOT0 
+U7-94 STM32F107VCT6-BOOT0 Passive 
+R13-1 RK73H1JTTD1002F-1 Input   
+)
+(
+SCL1 
+U7-95 STM32F107VCT6-PB8 Passive 
+U1-1 AT24C02CM5/TR-SCL Passive 
+R26-1 FRC0603F5101TS-1 Passive 
+)
+(
+SDA1 
+U7-96 STM32F107VCT6-PB9 Passive 
+U1-3 AT24C02CM5/TR-SDA Passive 
+R1-1 FRC0603F5101TS-1 Passive 
+)
+(
+$2N186 
+U8-10 INA381A1IDGSR-IN- Passive 
+C19-1 CL10B103KB8NNNC-1 Input   
+R12-1 SCR0603F5R6-1 Passive 
+)
+(
+$2N37 
+U8-9 INA381A1IDGSR-VOUT Passive 
+U8-8 INA381A1IDGSR-CMPIN Passive 
+R35-2 RK73H1JTTD1002F-2 Input   
+)
+(
+$2N184 
+U8-1 INA381A1IDGSR-IN+ Passive 
+C19-2 CL10B103KB8NNNC-2 Input   
+R11-1 SCR0603F5R6-1 Passive 
+)
+(
+VCC_IN 
+F2-1 BSMD2410C-2300T-1 Passive 
+X1-1 KF7.62-2P-1 Passive 
+)
+(
+VCC_F 
+D4-2 DS210W-A Passive 
+D7-1 SMCJ33A-K Passive 
+F1-2 5x20 BLX-A型 保险丝支架 XC-7-2 Passive 
+)
+(
+$2N155 
+C3-2 CL10B105KB8NQNC-2 Passive 
+U15-1 LV2862XLVDDCR-CB Passive 
+)
+(
+$2N153 
+C3-1 CL10B105KB8NQNC-1 Passive 
+U15-6 LV2862XLVDDCR-SW Passive 
+D1-1 DS210W-C Passive 
+L4-1 YNR6045-220M-1 Passive 
+)
+(
+$2N158 
+R7-1 FRC0603F1003TS-1 Passive 
+U15-4 LV2862XLVDDCR-SHDN# Passive 
+)
+(
+$2N157 
+U15-3 LV2862XLVDDCR-FB Passive 
+R8-1 ERJPA3F3302V-1 Passive 
+R36-1 RK73H1JTTD1002F-1 Input   
+)
+(
+SP2 
+R11-2 SCR0603F5R6-2 Passive 
+RSHUNT-5 FPM253WFR004TM-S1+ Passive 
+)
+(
+SN2 
+R12-2 SCR0603F5R6-2 Passive 
+RSHUNT-4 FPM253WFR004TM-S1- Passive 
+)
+(
+$2N189 
+D8-2 YLED0603G-- Passive 
+R37-2 0603WAF4700T5E-2 Input   
+)
+(
+RUN_G 
+R47-2 0603WAF1000T5E-2 Input   
+R50-1 FRC0603F1003TS-1 Passive 
+Q11-1 AO3422-G Passive 
+)
+(
+STOP_G 
+R48-2 0603WAF1000T5E-2 Input   
+R51-1 FRC0603F1003TS-1 Passive 
+Q12-1 AO3422-G Passive 
+)
+(
+RUN_LED_D 
+Q11-3 AO3422-D Passive 
+R52-1 0805W8F0000T5E-1 Input   
+)
+(
+RUN_LED_K 
+R52-2 0805W8F0000T5E-2 Input   
+X3-5 DB125-2.54-6P-GN-S-5 Passive 
+)
+(
+STOP_LED_D 
+Q12-3 AO3422-D Passive 
+R53-1 0805W8F0000T5E-1 Input   
+)
+(
+STOP_LED_K 
+R53-2 0805W8F0000T5E-2 Input   
+X3-6 DB125-2.54-6P-GN-S-6 Passive 
+)
+(
+RUN_IN 
+X3-2 DB125-2.54-6P-GN-S-2 Passive 
+R44-1 0603WAF2201T5E-1 Input   
+R55-1 1206W4F6200T5E-1 Input   
+)
+(
+STOP_IN 
+X3-3 DB125-2.54-6P-GN-S-3 Passive 
+R45-1 0603WAF2201T5E-1 Input   
+R56-1 1206W4F6200T5E-1 Input   
+)
+(
+LED_12V 
+X3-4 DB125-2.54-6P-GN-S-4 Passive 
+F3-2 BSMD1206-010-60V-2 Passive 
+X5-1 DB125-2.54-3P-GN-S-1 Passive 
+)
+(
+POT_VCC 
+X4-1 DB125-2.54-3P-GN-S-1 Passive 
+R49-2 0603WAF1001T5E-2 Input   
+)
+(
+POT_IN 
+X4-2 DB125-2.54-3P-GN-S-2 Passive 
+R46-1 RK73H1JTTD1002F-1 Input   
+R54-2 FRC0603F1003TS-2 Passive 
+)
+(
+ESTOP_NC 
+R57-1 0805W8F1501T5E-1 Input   
+X5-2 DB125-2.54-3P-GN-S-2 Passive 
+)
+(
+ESTOP_NO_IN 
+R59-1 0805W8F1501T5E-1 Input   
+X5-3 DB125-2.54-3P-GN-S-3 Passive 
+)
