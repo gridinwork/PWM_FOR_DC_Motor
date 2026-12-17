@@ -1,6 +1,6 @@
-# PCB_PWM v1h netlist by net
+# PCB_PWM v1i netlist by net
 
-Exported from EasyEDA Pro, 2026-12-16. Format: designator.pin(pin name). Nets like `$2N13` have no name on the schematic.
+Exported from EasyEDA Pro, 2026-12-17. Format: designator.pin(pin name). Nets like `$2N13` have no name on the schematic.
 
 | Net | Pins | Connected to |
 |---|---|---|
@@ -19,7 +19,7 @@ Exported from EasyEDA Pro, 2026-12-16. Format: designator.pin(pin name). Nets li
 | `$2N19` | 2 | C4.1, U2.8(DVDD) |
 | `$2N2` | 3 | Q3.4(G), Q4.4(G), U2.22(GL2) |
 | `$2N3` | 3 | Q5.4(G), Q6.4(G), U2.17(GH1) |
-| `$2N37` | 3 | R35.2, U8.8(CMPIN), U8.9(VOUT) |
+| `$2N37` | 4 | R35.2, TP2.1, U8.8(CMPIN), U8.9(VOUT) |
 | `$2N4` | 3 | Q7.4(G), Q8.4(G), U2.19(GL1) |
 | `$2N5` | 3 | Q1.4(G), Q2.4(G), U2.24(GH2) |
 | `$2N9` | 2 | RIDRIVE.2, U2.12(IDRIVE) |
@@ -34,14 +34,14 @@ Exported from EasyEDA Pro, 2026-12-16. Format: designator.pin(pin name). Nets li
 | `ESTOP_NC` | 2 | R57.1, X5.2 |
 | `ESTOP_NO` | 5 | C47.2, D12.3, R59.2, R60.1, U7.1(PE2) |
 | `ESTOP_NO_IN` | 2 | R59.1, X5.3 |
-| `ESTOP_OK` | 6 | C46.2, D11.3, R57.2, R58.1, U2.13(nSLEEP), U7.3(PE4) |
-| `GND` | 81 | C1.2, C4.2, C5.1, C6.1, C7.1, C8.1, C10.1, C11.1, C12.2, C15.1, C16.1, C17.1, C18.1, C20.1, C21.1, C22.1, C23.1, C24.2, C25.1, C26.1, C27.1, C28.1, C29.1, C30.1, C35.1, C37.1, C38.1, C39.2, C40.1, C41.1, C42.1, C43.1, C44.1, C45.1, C46.1, C47.1, D1.2(A), D2.2(A), D3.2(A), D7.2(A), D9.1, D10.1, D12.1, H1.3, H2.1, Q11.2(S), Q12.2(S), R4.1, R10.1, R13.2, R36.2, R37.1, R50.2, R51.2, R54.1, R58.2, R60.2, RSHUNT.2(F-), SW5.1, U1.2(GND), U1.5(WP), U2.5(GND), U2.16(GND), U2.25(GND), U7.10(VSS_5), U7.19(VSSA), U7.20(VREF-), U7.27(VSS_4), U7.49(VSS_1), U7.74(VSS_2), U7.99(VSS_3), U8.4(RESET), U8.5(GND), U9.2, U10.2, U11.2, U12.2, U15.2(GND), X1.2, X3.1, X4.3 |
+| `ESTOP_OK` | 7 | C46.2, D11.3, R57.2, R58.1, TP4.1, U2.13(nSLEEP), U7.3(PE4) |
+| `GND` | 83 | C1.2, C4.2, C5.1, C6.1, C7.1, C8.1, C10.1, C11.1, C12.2, C15.1, C16.1, C17.1, C18.1, C20.1, C21.1, C22.1, C23.1, C24.2, C25.1, C26.1, C27.1, C28.1, C29.1, C30.1, C35.1, C37.1, C38.1, C39.2, C40.1, C41.1, C42.1, C43.1, C44.1, C45.1, C46.1, C47.1, D1.2(A), D2.2(A), D3.2(A), D7.2(A), D9.1, D10.1, D12.1, H1.3, H2.1, Q11.2(S), Q12.2(S), R4.1, R10.1, R13.2, R36.2, R37.1, R50.2, R51.2, R54.1, R58.2, R60.2, RSHUNT.2(F-), SW5.1, TP5.1, TP6.1, U1.2(GND), U1.5(WP), U2.5(GND), U2.16(GND), U2.25(GND), U7.10(VSS_5), U7.19(VSSA), U7.20(VREF-), U7.27(VSS_4), U7.49(VSS_1), U7.74(VSS_2), U7.99(VSS_3), U8.4(RESET), U8.5(GND), U9.2, U10.2, U11.2, U12.2, U15.2(GND), X1.2, X3.1, X4.3 |
 | `ISENSE` | 3 | C16.2, R35.1, U7.25(PA2) |
 | `LED_12V` | 3 | F3.2, X3.4, X5.1 |
 | `MOTOR_N` | 10 | Q5.1(S), Q5.2(S), Q5.3(S), Q6.1(S), Q6.2(S), Q6.3(S), Q7.5(D), Q8.5(D), U2.18(SH1), X2.1 |
 | `MOTOR_P` | 10 | Q1.1(S), Q1.2(S), Q1.3(S), Q2.1(S), Q2.2(S), Q2.3(S), Q3.5(D), Q4.5(D), U2.23(SH2), X2.2 |
 | `NRST` | 5 | C12.1, H1.5, R15.2, SW5.2, U7.14(NRST) |
-| `OCP_INT#` | 4 | D11.1, R14.1, U7.51(PB12), U8.3(ALERT#) |
+| `OCP_INT#` | 5 | D11.1, R14.1, TP3.1, U7.51(PB12), U8.3(ALERT#) |
 | `OCP_VREF` | 2 | U7.30(PA5), U8.7(CMPREF) |
 | `OSC_IN` | 4 | C26.2, R16.1, U4.1, U7.12(OSC_IN) |
 | `OSC_OUT` | 4 | C28.2, R16.2, U4.2, U7.13(OSC_OUT) |
@@ -76,5 +76,5 @@ Exported from EasyEDA Pro, 2026-12-16. Format: designator.pin(pin name). Nets li
 | `VCC_F` | 3 | D4.2(A), D7.1(K), F1.2 |
 | `VCC_IN` | 2 | F2.1, X1.1 |
 | `VDDA` | 6 | C24.1, C25.2, C27.2, L3.1, U7.21(VREF+), U7.22(VDDA) |
-| `VM_DRV` | 7 | C9.1, C35.2, C37.2, C38.2, C40.2, F4.1, U2.1(VM) |
+| `VM_DRV` | 8 | C9.1, C35.2, C37.2, C38.2, C40.2, F4.1, TP1.1, U2.1(VM) |
 | `VSENSE` | 4 | C8.2, R5.1, R10.2, U7.26(PA3) |

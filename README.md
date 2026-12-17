@@ -1,21 +1,31 @@
-# PWM controller for a 12 V brushed DC motor
+# PWM speed controller with start / stop and emergency stop for a 12 V, 60 W DC motor
 
 [Русская версия](README_RU.md)
 
 ![Board, 3D view](images/3d_front.png)
 
-A PWM speed controller for a 12 V brushed DC motor, with an STM32F107 microcontroller, a TI DRV8701 gate driver and an H-bridge of eight MOSFETs. Speed is set with a potentiometer, the motor is controlled with RUN and STOP buttons, and an emergency stop button switches the motor driver off in hardware.
+A general-purpose board for running a 12 V brushed DC motor. It does three things:
 
-> **Status: v1h, 16 Dec 2026. The board has not been built yet and there is no firmware for it.**
+- **sets the speed** with PWM, from a potentiometer;
+- **starts and stops the motor** with RUN and STOP buttons with lamps;
+- **protects**: an emergency stop button switches the motor driver off in hardware, and the board watches current, voltage and temperature.
+
+Inside: an STM32F107 microcontroller, a TI DRV8701 gate driver, an H-bridge of eight MOSFETs and an INA381 current amplifier.
+
+> **Status: v1i, 17 Dec 2026. The board has not been built yet and there is no firmware for it.**
 > The design was checked from the files only (schematic, Gerber, netlist, DRC). The currents below are design targets, not measurements. The pictures are 3D renders, not photos.
 
 | Parameter | Value |
 |---|---|
 | Supply | 12 V DC, working range 11–14.8 V |
-| Motor | brushed DC, one direction, 12 V / 60 W |
+| Motor | brushed DC, one direction, **12 V / 60 W**, 5–7 A under load |
 | Motor current | design target: 15 A continuous, 30 A for 1 s |
 | PWM | 20 kHz or higher, 0–100 % |
 | Current limit | set by firmware through a DAC, 10–12 A suggested |
+| Speed control | 10 kΩ potentiometer |
+| Start / stop | RUN (normally open) and STOP (normally closed) buttons, 12 V lamp outputs |
+| Protection | emergency stop in hardware, two overcurrent circuits, supply voltage and MOSFET temperature sensing, fuses, TVS diodes |
+| Supply capacitors | 4 × 1000 µF, 50 V |
 | Board | 112.75 × 74.93 × 1.6 mm, 2 layers, 1 oz copper |
 | Parts | 124 on the board, all with LCSC part numbers |
 
@@ -76,7 +86,7 @@ The driver's current limit is `I = (VREF − VOFF) / (20 × 0.004 Ω)`, where VR
 | Motor current | PA2 | 80 mV per amp, saturates near 40 A |
 | Supply voltage | PA3 | 0.0834 V per volt, reads about 0.4 V low because of D4 |
 | MOSFET temperature | PC5 | NTC 10 kΩ, B3950 |
-| Potentiometer | PA1 | full scale about 3.0 V |
+| Potentiometer | PA1 | full scale about 2.1 V; above 2.5 V means a broken ground wire |
 | Overcurrent from INA381 | PB12 | low = fault, threshold from DAC PA5 |
 | Driver fault | PB14 | low = fault |
 | Driver is limiting current | PD11 | low = limiting |
@@ -116,10 +126,22 @@ RUN is a normally open contact, STOP is normally closed, so a broken STOP wire a
 | **X1** KF7.62-2P | 1 +12 V, 2 GND | supply, 14 AWG wire |
 | **X2** KF7.62-2P | 1 M−, 2 M+ | motor, 14 AWG wire |
 | **X3** DB125-2.54-6P | 1 GND, 2 RUN, 3 STOP, 4 +12 V lamps, 5 RUN lamp −, 6 STOP lamp − | buttons |
-| **X4** DB125-2.54-3P | 1 3.3 V through 1 kΩ, 2 wiper, 3 GND | 10 kΩ linear potentiometer |
+| **X4** DB125-2.54-3P | 1 3.3 V through 5.1 kΩ, 2 wiper, 3 GND | 10 kΩ linear potentiometer |
 | **X5** DB125-2.54-3P | 1 +12 V, 2 NC return, 3 NO return | emergency stop |
 | **H1** 1×6, 2.54 mm | 1 3.3 V, 2 SWCLK, 3 GND, 4 SWDIO, 5 NRST, 6 SWO | ST-Link |
 | **H2** 1×3, 2.54 mm | 1 GND, 2 RX (PC11), 3 TX (PC10) | UART4, 3.3 V levels |
+
+## Test points
+
+Six bare pads, Ø1.5 mm, on the top side. Values are calculated, not measured.
+
+| Point | Label | Signal | Expected |
+|---|---|---|---|
+| TP1 | VM | driver supply | same as the input, 11–14.8 V |
+| TP2 | IOUT | INA381 output | 0.08 V per amp |
+| TP3 | OCP# | overcurrent and emergency stop | 3.3 V in normal work, below 0.5 V on a fault |
+| TP4 | ESTOP | driver enable | 2.5–3.4 V, about 0.15 V when the button is pressed |
+| TP5, TP6 | GND | ground at U8 and at the driver | 0 V |
 
 ## What the firmware must do
 
@@ -133,6 +155,8 @@ The board needs its own firmware. The [original author's firmware](https://githu
 6. Treat PD9 high as STOP (the contact is normally closed).
 7. Stop on low voltage (about 9 V), overheating, a driver fault and a stalled motor.
 8. Enable the independent watchdog.
+9. Stop if the potentiometer reads above 0.76 of the ADC range (code about 3110 of 4095): its ground wire is broken.
+10. If PWM is on but the current is zero, fuse F4 may have blown. Hold nSLEEP low: switch PE4 to an open-drain output and drive it **only low, never high**. The DRV8701 datasheet (p. 27) does not allow nSLEEP to be high without VM.
 
 Other pins: RUN lamp PB11, STOP lamp PE6, RUN button PD8, EEPROM AT24C02 on PB8 / PB9 (address 0x50). The full list is in [nets.md](hardware/schematic/nets.md).
 
@@ -153,19 +177,22 @@ Origin is the lower left corner, top view, in mm.
 
 | Folder | Contents |
 |---|---|
-| [hardware/easyeda](hardware/easyeda) | EasyEDA Pro project, schematic and board. Open with File → Import → EasyEDA Pro |
-| [hardware/schematic](hardware/schematic) | schematic PDF, netlist, list of nets and pins |
+| [hardware/easyeda](hardware/easyeda) | ready EasyEDA Pro project, schematic and board together. Open with File → Import → EasyEDA Pro |
+| [hardware/schematic](hardware/schematic) | schematic as PDF and SVG, netlist, and plain-text tables: [nets](hardware/schematic/nets.md) and [pins](hardware/schematic/pins.csv) |
 | [hardware/gerber](hardware/gerber) | Gerber and drill files, one zip |
 | [hardware/assembly](hardware/assembly) | BOM and placement file for JLCPCB, full BOM with manufacturers |
 | [hardware/3d](hardware/3d) | STEP model with all parts |
-| [hardware/checks](hardware/checks) | DRC report and rules, IPC-D-356A netlist |
+| [hardware/checks](hardware/checks) | DRC report and rules, IPC-D-356A netlist, `pcb_state.json` (parts, tracks, vias and pours for scripts) |
+| [hardware/DATASHEETS.md](hardware/DATASHEETS.md) | links to the part pages with datasheets |
+
+To download everything at once: **Code → Download ZIP**.
 
 ## Ordering
 
 2 layers, 1.6 mm, 1 oz copper, lead-free HASL, Standard assembly on **both sides** (D2, D3 and C42–C45 are on the bottom).
 
 - In the JLCPCB viewer check the rotation and pin 1 of every IC, diode, transistor and terminal before paying. The placement file has not been checked there yet.
-- The fuse link for F1 is not assembled by the factory. Buy it separately: 5 × 20 mm, 1.5 A, fast-acting.
+- The fuse link for F1 is not assembled by the factory. Buy it separately: 5 × 20 mm, 1.5 A, fast-acting, with a DC voltage rating in its datasheet.
 
 ## First power-up
 
@@ -179,7 +206,9 @@ Origin is the lower left corner, top view, in mm.
 - No reverse polarity protection and no isolation between two supplies.
 - A long automotive load dump (tens to hundreds of milliseconds) can destroy D2 and D3. Short spikes are clamped.
 - If F4 blows, the driver loses power but its fault output stays high. The firmware can detect this as "PWM is on, current is zero".
-- A broken ground wire on the potentiometer gives almost full speed.
+- A broken ground wire on the potentiometer looks like a high speed setting. From v1i the firmware can detect it (item 9), there is no hardware protection.
+- Heating at 15 A has not been measured. By calculation the board dissipates about 4–5 W there and about 1 W at 5–7 A.
+- The MOSFET manufacturer gives no package drawing for this exact part. The footprint was checked against another part in the same package.
 
 ## Schematic
 
@@ -200,7 +229,7 @@ Origin is the lower left corner, top view, in mm.
 This board is derived from [DC Motor Controller](https://oshwlab.com/sascha23095123423/project_dzierqaj) rev 1.2 by sascha432, Apache License 2.0.
 
 **Removed:** display, encoder, USB, LED string driver, speed sensor connector.
-**Added:** screw terminals, RUN and STOP inputs, lamp switches, speed potentiometer input, two-channel emergency stop, separate driver fuse.
+**Added:** screw terminals, RUN and STOP inputs, lamp switches, speed potentiometer input, two-channel emergency stop, separate driver fuse, test points.
 **Replaced:** MOSFETs, input TVS diodes and several passive parts. The board was rearranged and shortened.
 
 Published under the same [Apache License 2.0](LICENSE), see [NOTICE](NOTICE). The design comes without any warranty; check it yourself before building.

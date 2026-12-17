@@ -5031,74 +5031,6 @@ R0603
 ]
 [
 DESIGNATOR
-R49
-FOOTPRINT
-R0603
-PARTTYPE
-0603WAF1001T5E
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Symbol
-0603WAF1001T5E
-Designator
-R49
-Device
-0603WAF1001T5E
-Unique ID
-gge37
-LCSC Part Name
-
-Supplier Part
-C21190
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0603WAF1001T5E
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Supplier
-LCSC
-3D Model Title
-R0603
-Type
-
-Value
-
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Name
-1kΩ
-Description
-
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
 D9
 FOOTPRINT
 SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
@@ -6319,6 +6251,330 @@ Channel ID
 
 *
 ]
+[
+DESIGNATOR
+TP1
+FOOTPRINT
+SMD-1_BD1.5
+PARTTYPE
+TestPoint-1.5mm
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge56
+Add into BOM
+no
+Convert to PCB
+yes
+Designator
+TP1
+Symbol
+Test-Point
+Device
+TestPoint-1.5mm
+Name
+TP
+3D Model Title
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+
+Manufacturer Part
+
+Supplier
+
+Supplier Part
+Test-Point.1
+
+*
+]
+[
+DESIGNATOR
+R49
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F5101TS
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge57
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+5.1kΩ
+Designator
+R49
+Symbol
+5.1kΩ
+Device
+FRC0603F5101TS
+Description
+
+Supplier
+LCSC
+Supplier Part
+C2907044
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F5101TS
+JLCPCB Part Class
+
+Origin 3D Model Title
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP2
+FOOTPRINT
+SMD-1_BD1.5
+PARTTYPE
+TestPoint-1.5mm
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge58
+Add into BOM
+no
+Convert to PCB
+yes
+Designator
+TP2
+Symbol
+Test-Point
+Device
+TestPoint-1.5mm
+Name
+TP
+3D Model Title
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+
+Manufacturer Part
+
+Supplier
+
+Supplier Part
+Test-Point.1
+
+*
+]
+[
+DESIGNATOR
+TP3
+FOOTPRINT
+SMD-1_BD1.5
+PARTTYPE
+TestPoint-1.5mm
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge59
+Add into BOM
+no
+Convert to PCB
+yes
+Designator
+TP3
+Symbol
+Test-Point
+Device
+TestPoint-1.5mm
+Name
+TP
+3D Model Title
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+
+Manufacturer Part
+
+Supplier
+
+Supplier Part
+Test-Point.1
+
+*
+]
+[
+DESIGNATOR
+TP4
+FOOTPRINT
+SMD-1_BD1.5
+PARTTYPE
+TestPoint-1.5mm
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge60
+Add into BOM
+no
+Convert to PCB
+yes
+Designator
+TP4
+Symbol
+Test-Point
+Device
+TestPoint-1.5mm
+Name
+TP
+3D Model Title
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+
+Manufacturer Part
+
+Supplier
+
+Supplier Part
+Test-Point.1
+
+*
+]
+[
+DESIGNATOR
+TP5
+FOOTPRINT
+SMD-1_BD1.5
+PARTTYPE
+TestPoint-1.5mm
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge61
+Add into BOM
+no
+Convert to PCB
+yes
+Designator
+TP5
+Symbol
+Test-Point
+Device
+TestPoint-1.5mm
+Name
+TP
+3D Model Title
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+
+Manufacturer Part
+
+Supplier
+
+Supplier Part
+Test-Point.1
+
+*
+]
+[
+DESIGNATOR
+TP6
+FOOTPRINT
+SMD-1_BD1.5
+PARTTYPE
+TestPoint-1.5mm
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge62
+Add into BOM
+no
+Convert to PCB
+yes
+Designator
+TP6
+Symbol
+Test-Point
+Device
+TestPoint-1.5mm
+Name
+TP
+3D Model Title
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+
+Manufacturer Part
+
+Supplier
+
+Supplier Part
+Test-Point.1
+
+*
+]
 (
 MOTOR_P 
 Q1-3 WSD60N10GDN56-S Passive 
@@ -6367,6 +6623,7 @@ C38-2 HGC0805R5106K500NSLJ-2 Passive
 C9-1 CL10B105KB8NQNC-1 Passive 
 C40-2 CL10B104KB8NNNC-2 Input   
 F4-1 BSMD1206C-1100T-1 Passive 
+TP1-1 TestPoint-1.5mm-1 Passive 
 )
 (
 $2N124 
@@ -6466,6 +6723,8 @@ C46-1 CL10B104KB8NNNC-1 Input
 R60-2 0603WAF4700T5E-2 Input   
 C47-1 CL10B104KB8NNNC-1 Input   
 D12-1 BAT54S-1 Passive 
+TP5-1 TestPoint-1.5mm-1 Passive 
+TP6-1 TestPoint-1.5mm-1 Passive 
 )
 (
 DRVOCP_VREF 
@@ -6508,6 +6767,7 @@ R57-2 0805W8F1501T5E-2 Input
 R58-1 0603WAF4700T5E-1 Input   
 C46-2 CL10B104KB8NNNC-2 Input   
 D11-3 BAT54S-3 Passive 
+TP4-1 TestPoint-1.5mm-1 Passive 
 )
 (
 DRV_IN2 
@@ -6620,13 +6880,13 @@ C17-2 0805X5R226M160NT-2 Passive
 H1-1 2.54-1x6P直针-1 Input   
 L4-2 YNR6045-220M-2 Passive 
 D8-1 YLED0603G-+ Passive 
-R49-1 0603WAF1001T5E-1 Input   
 D9-2 BAT54S-2 Passive 
 D10-2 BAT54S-2 Passive 
 R55-2 1206W4F6200T5E-2 Input   
 R56-2 1206W4F6200T5E-2 Input   
 D11-2 BAT54S-2 Passive 
 D12-2 BAT54S-2 Passive 
+R49-1 FRC0603F5101TS-1 Passive 
 )
 (
 VSENSE 
@@ -6714,6 +6974,7 @@ U7-51 STM32F107VCT6-PB12 Passive
 U8-3 INA381A1IDGSR-ALERT# Passive 
 R14-1 RK73H1JTTD1002F-1 Input   
 D11-1 BAT54S-1 Passive 
+TP3-1 TestPoint-1.5mm-1 Passive 
 )
 (
 RUN_BTN 
@@ -6784,6 +7045,7 @@ $2N37
 U8-9 INA381A1IDGSR-VOUT Passive 
 U8-8 INA381A1IDGSR-CMPIN Passive 
 R35-2 RK73H1JTTD1002F-2 Input   
+TP2-1 TestPoint-1.5mm-1 Passive 
 )
 (
 $2N184 
@@ -6893,7 +7155,7 @@ X5-1 DB125-2.54-3P-GN-S-1 Passive
 (
 POT_VCC 
 X4-1 DB125-2.54-3P-GN-S-1 Passive 
-R49-2 0603WAF1001T5E-2 Input   
+R49-2 FRC0603F5101TS-2 Passive 
 )
 (
 POT_IN 

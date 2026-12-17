@@ -1,4 +1,4 @@
-EasyEDA Pro DRC, PCB_PWM v1h (final build), 2026-12-16. Coordinates x, y in units of 10 mil.
+EasyEDA Pro DRC, PCB_PWM v1i, 2026-12-17. Coordinates x, y in units of 10 mil.
 16 messages, all expected: polarity lines inside the footprints of U9-U12 and the Kelvin pads of RSHUNT.
 8 ('Clearance Error in the same footprint', 'Line to TH Pad', '')
      (['Line: e3', 'TH Pad(GND): U9_2'], '0mil', 'Top Layer', ['e2280e11', 'e2280e13'], {'x': 774.9, 'y': -428.09999999999997})
