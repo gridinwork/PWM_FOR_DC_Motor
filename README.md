@@ -194,7 +194,7 @@ Notes for anyone who wants to review the board, a person or an AI agent.
 **Not verified yet:**
 
 - stock of D2 (LCSC C438159), Q14 (C15127), Q13 (C37130), D13 (C2103), D14 (C43490) and R57 (C160067) at the JLCPCB warehouse at the time of ordering;
-- the VM monitor on a built board: with F4 removed and 11–14.8 V at X1, TP4 must be below 0.1 V; with VM fed below VCC, TP4 must drop before VCC − VM reaches 1.9 V (11 V input);
+- the VM monitor on a built board: with F4 removed and 11–14.8 V at X1, TP4 must be below 0.05 V; with VM fed below VCC, TP4 must drop before VCC − VM reaches 1.9 V (11 V input);
 - rotation of D2 in the JLCPCB assembly preview: the cathode band must face U10;
 - voltage spikes on VCC and the temperature near the shunt at 15 A: only on a built board. VCC spikes on the drains of Q1 and Q5, measured against the low-side sources, should stay below 17 V in all modes including braking: since v1n the VM monitor (D14) also stops the driver at about 18–19 V.
 
