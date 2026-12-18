@@ -158,6 +158,7 @@ The board needs its own firmware. The [original author's firmware](https://githu
 8. Enable the independent watchdog.
 9. Stop if the potentiometer reads above 0.76 of the ADC range (code about 3110 of 4095): its ground wire is broken.
 10. If PWM is on but the current is zero, fuse F4 may have blown. Since v1m Q14 and Q13 hold nSLEEP low in hardware, and PE4 then reads 0 as if the button were pressed. The firmware may also switch PE4 to an open-drain output and drive it **only low, never high**.
+11. Overvoltage: above about 18 V on VCC (about 19 V at 25 °C) D14 makes Q14 and Q13 pull nSLEEP, PE4 and PB12 low — the same signal as the emergency button or a blown F4. Do not restart the motor automatically; require a new RUN press. A short spike when the supply is connected may trip it once: clear the fault after start-up if `ESTOP_OK` and PE2 are normal.
 
 Other pins: RUN lamp PB11, STOP lamp PE6, RUN button PD8, EEPROM AT24C02 on PB8 / PB9 (address 0x50). The full list is in [nets.md](hardware/schematic/nets.md).
 
@@ -195,7 +196,7 @@ Notes for anyone who wants to review the board, a person or an AI agent.
 - stock of D2 (LCSC C438159), Q14 (C15127), Q13 (C37130), D13 (C2103), D14 (C43490) and R57 (C160067) at the JLCPCB warehouse at the time of ordering;
 - the VM monitor on a built board: with F4 removed and 11–14.8 V at X1, TP4 must be below 0.1 V; with VM fed below VCC, TP4 must drop before VCC − VM reaches 1.9 V (11 V input);
 - rotation of D2 in the JLCPCB assembly preview: the cathode band must face U10;
-- voltage spikes on VCC and the temperature near the shunt at 15 A: only on a built board. VCC spikes on the drains of Q1 and Q5, measured against the low-side sources, should stay below 20 V.
+- voltage spikes on VCC and the temperature near the shunt at 15 A: only on a built board. VCC spikes on the drains of Q1 and Q5, measured against the low-side sources, should stay below 17 V in all modes including braking: since v1n the VM monitor (D14) also stops the driver at about 18–19 V.
 
 `hardware/checks/pcb_state.json` lists every part with its pads and nets, every track, via and pour. Coordinates there are in mil, in the EasyEDA coordinate system.
 
@@ -205,7 +206,7 @@ Fixes after the review of v1m:
 - **D14 BZT52C18 (18 V)** across Q14 (cathode on VCC, anode on VM_FLT). Without it, a 38.9 V surge clamped by D2 would put up to 38.9 V across the closed Q14, whose limit is 30 V. Now VDS of Q14 stays at or below 19.1 V. During such a surge D14 conducts, Q13 turns on and the driver sleeps for the duration of the surge.
 - **R62 30 kΩ / R63 10 kΩ** instead of 100 kΩ / 33 kΩ: lower node impedance, so the leakage of Q14 when hot cannot turn on Q13 (0.19 V at 25 µA instead of up to 1.3 V).
 - F4 is a time-lag fuse, not a PTC; descriptions corrected. Unused encoder notes removed from the schematic.
-- The board is not yet approved by the reviewer for v1n.
+- The reviewer approved v1n for a prototype order (18 Dec 2026). It has not been built or measured yet.
 
 ## Changes in v1m (18 Dec 2026)
 
