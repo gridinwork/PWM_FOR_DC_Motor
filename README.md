@@ -12,7 +12,7 @@ A general-purpose board for running a 12 V brushed DC motor. It does three thing
 
 Inside: an STM32F107 microcontroller, a TI DRV8701 gate driver, an H-bridge of eight MOSFETs and an INA381 current amplifier.
 
-> **Status: v1i, 17 Dec 2026. The board has not been built yet and there is no firmware for it.**
+> **Status: v1j, 18 Dec 2026. The board has not been built yet and there is no firmware for it.**
 > The design was checked from the files only (schematic, Gerber, netlist, DRC). The currents below are design targets, not measurements. The pictures are 3D renders, not photos.
 
 | Parameter | Value |
@@ -27,13 +27,13 @@ Inside: an STM32F107 microcontroller, a TI DRV8701 gate driver, an H-bridge of e
 | Protection | emergency stop in hardware, two overcurrent circuits, supply voltage and MOSFET temperature sensing, fuses, TVS diodes |
 | Supply capacitors | 4 × 1000 µF, 50 V |
 | Board | 112.75 × 74.93 × 1.6 mm, 2 layers, 1 oz copper |
-| Parts | 124 on the board, all with LCSC part numbers |
+| Parts | 123 on the board, all with LCSC part numbers, **all SMD parts on the top side** |
 
 ## How it works
 
 ```mermaid
 flowchart LR
-  IN["X1<br/>12 V in"] --> F2["F2 30 A<br/>D2, D3 TVS<br/>4 x 1000 uF"]
+  IN["X1<br/>12 V in"] --> F2["F2 30 A<br/>D2 TVS 3 kW<br/>4 x 1000 uF"]
   F2 --> BR["H-bridge<br/>Q1-Q8"]
   BR <--> M["X2<br/>motor"]
   BR --> SH["4 mOhm shunt"]
@@ -56,7 +56,7 @@ flowchart LR
 
 ### Power input
 
-`X1 → F2 (30 A) → VCC` feeds the bridge. D2 and D3 (SMCJ24A) clamp short voltage spikes, four 1000 µF capacitors smooth the bridge current.
+`X1 → F2 (30 A) → VCC` feeds the bridge. D2 (SMDJ24A, 3 kW) clamps short voltage spikes, four 1000 µF capacitors smooth the bridge current.
 
 The logic has its own branch: `VCC → F1 (1.5 A) → D4 → VCC2 → U15 → 3.3 V`. D7 (SMCJ33A) works together with F1: at a dangerous voltage D7 conducts and blows the fuse, which saves the 3.3 V converter and the microcontroller.
 
@@ -160,6 +160,43 @@ The board needs its own firmware. The [original author's firmware](https://githu
 
 Other pins: RUN lamp PB11, STOP lamp PE6, RUN button PD8, EEPROM AT24C02 on PB8 / PB9 (address 0x50). The full list is in [nets.md](hardware/schematic/nets.md).
 
+## Checking the design
+
+Notes for anyone who wants to review the board, a person or an AI agent.
+
+**Source of truth for connections:** the netlist [PCB_PWM_v1j_netlist_protel2.net](hardware/schematic/PCB_PWM_v1j_netlist_protel2.net), [nets.md](hardware/schematic/nets.md) and [pins.csv](hardware/schematic/pins.csv). The PDF schematic is for reading. The EasyEDA project has the same schematic and board.
+
+**Expected numbers.** If you count something else, something is wrong.
+
+| What | Value |
+|---|---|
+| Parts | 123, plus 6 test points TP1–TP6 (bare pads, not in the BOM and not in the placement file) |
+| Nets | 74 |
+| Connected pins | 374 (368 on parts, 6 on test points) |
+| JLCPCB BOM | 50 LCSC part numbers; the F1 fuse link is bought separately |
+| Placement file (CPL) | 123 rows, **all on the top side** |
+| DRC | 16 messages, all expected: 8 silkscreen polarity lines inside the footprints of U9–U12 and 8 at the Kelvin pads of RSHUNT. Any other message is a real problem |
+| Copper against the netlist | no opens. The only joined nets are the Kelvin connections of RSHUNT: SP and SP2 with `$2N13`, SN and SN2 with GND |
+| Bottom side | no SMD parts and no bottom paste layer in the Gerber. Only through-hole leads come out: X1–X5, H1, H2, U9–U12 and the F1 holder, up to 3.4 mm |
+
+**What to check:**
+
+1. Every IC and transistor against its datasheet ([DATASHEETS.md](hardware/DATASHEETS.md)): pin 1, pinout, ratings at 11–14.8 V.
+2. Power path for 15 A continuous and 30 A for 1 s on 1 oz copper: pours from X1 through F2, the bridge, RSHUNT and X2.
+3. Input protection: D2 clamps at 38.9 V at 77 A. Compare with the DRV8701 VM limit (47 V) and the MOSFETs (100 V).
+4. Gate drive, current sensing and the emergency stop chain as described above.
+5. Placement: rotation and pin 1 of every part in the CPL against its footprint.
+6. The firmware requirements in "What the firmware must do".
+
+`hardware/checks/pcb_state.json` lists every part with its pads and nets, every track, via and pour. Coordinates there are in mil, in the EasyEDA coordinate system.
+
+## Changes in v1j (18 Dec 2026)
+
+- **All SMD parts are on the top side**, so the board is assembled on one side only. Through-hole parts are soldered from the bottom as before.
+- Two TVS diodes SMCJ24A (1.5 kW each, D2 and D3, on the bottom) are replaced with **one SMDJ24A (3 kW, LCSC C438159)** on the top next to X1. Same 24 V standoff voltage, same 38.9 V clamping, same SMC package, twice the pulse current of one old diode. D3 is gone.
+- C42–C45 (10 µF) moved to the top: C42 and C43 next to D2, C44 and C45 next to the drains of Q5 and Q6.
+- New 3 mm VCC track to D2, 4 ground vias added, 6 VCC vias under C44 and C45 removed. All other routing, the board size, holes and connectors are unchanged.
+
 ## Dimensions
 
 Origin is the lower left corner, top view, in mm.
@@ -169,7 +206,7 @@ Origin is the lower left corner, top view, in mm.
 | Board | 112.75 × 74.93 × 1.6, corner radius 3 |
 | Holes | 4 × Ø3.2 (M3): (3.55; 3.80), (109.19; 3.80), (3.55; 71.13), (109.19; 71.13) |
 | Height above the board | 24.9 (capacitors), terminals X1 and X2 12.1 |
-| Below the board | 3.4 |
+| Below the board | 3.4 (only through-hole leads, no parts) |
 
 ![Side view](images/3d_side.png)
 
@@ -189,7 +226,7 @@ To download everything at once: **Code → Download ZIP**.
 
 ## Ordering
 
-2 layers, 1.6 mm, 1 oz copper, lead-free HASL, Standard assembly on **both sides** (D2, D3 and C42–C45 are on the bottom).
+2 layers, 1.6 mm, 1 oz copper, lead-free HASL, assembly on **one side**: all SMD parts are on the top. Through-hole parts are soldered from the bottom.
 
 - In the JLCPCB viewer check the rotation and pin 1 of every IC, diode, transistor and terminal before paying. The placement file has not been checked there yet.
 - The fuse link for F1 is not assembled by the factory. Buy it separately: 5 × 20 mm, 1.5 A, fast-acting, with a DC voltage rating in its datasheet.
@@ -204,7 +241,7 @@ To download everything at once: **Code → Download ZIP**.
 ## Known limits
 
 - No reverse polarity protection and no isolation between two supplies.
-- A long automotive load dump (tens to hundreds of milliseconds) can destroy D2 and D3. Short spikes are clamped.
+- A long automotive load dump (tens to hundreds of milliseconds) can destroy D2. Short spikes are clamped.
 - If F4 blows, the driver loses power but its fault output stays high. The firmware can detect this as "PWM is on, current is zero".
 - A broken ground wire on the potentiometer looks like a high speed setting. From v1i the firmware can detect it (item 9), there is no hardware protection.
 - Heating at 15 A has not been measured. By calculation the board dissipates about 4–5 W there and about 1 W at 5–7 A.

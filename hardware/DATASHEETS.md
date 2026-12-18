@@ -13,7 +13,7 @@ The PDF files belong to the manufacturers and are not copied here. Each link ope
 | C17 | 0805X5R226M160NT | AIDE | [C49326686](https://jlcpcb.com/partdetail/C49326686) |
 | C26, C28 | CL10C220JB8NNNC | SAMSUNG | [C1653](https://jlcpcb.com/partdetail/C1653) |
 | D1, D4 | DS210W | Jingdao Microelectronics | [C116100](https://jlcpcb.com/partdetail/C116100) |
-| D2, D3 | SMCJ24A | Littelfuse | [C224045](https://jlcpcb.com/partdetail/C224045) |
+| D2 | SMDJ24A | Jingdao Microelectronics | [C438159](https://jlcpcb.com/partdetail/C438159) |
 | D7 | SMCJ33A | Littelfuse | [C224049](https://jlcpcb.com/partdetail/C224049) |
 | D8 | YLED0603G | YONGYUTAI | [C19273151](https://jlcpcb.com/partdetail/C19273151) |
 | D9, D10, D11, D12 | BAT54S | BORN | [C266597](https://jlcpcb.com/partdetail/C266597) |

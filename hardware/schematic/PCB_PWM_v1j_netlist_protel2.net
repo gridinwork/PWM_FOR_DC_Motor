@@ -2183,48 +2183,6 @@ Description
 ]
 [
 DESIGNATOR
-D2
-FOOTPRINT
-SMC_L6.9-W5.8-LS7.9-RD
-PARTTYPE
-SMCJ24A
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Name
-SMCJ24A
-Designator
-D2
-Symbol
-SMCJ58A
-Device
-SMCJ24A
-Supplier
-LCSC
-Supplier Part
-C224045
-Manufacturer
-Littelfuse
-Manufacturer Part
-SMCJ24A
-JLCPCB Part Class
-
-Unique ID
-ggefdf6f69ea1535081
-Origin 3D Model Title
-
-Description
-
-
-*
-]
-[
-DESIGNATOR
 R30
 FOOTPRINT
 R0603
@@ -2892,48 +2850,6 @@ Description
 
 Origin 3D Model Title
 C0603_L1.6-W0.8-H0.8
-
-*
-]
-[
-DESIGNATOR
-D3
-FOOTPRINT
-SMC_L6.9-W5.8-LS7.9-RD
-PARTTYPE
-SMCJ24A
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Name
-SMCJ24A
-Designator
-D3
-Symbol
-SMCJ58A
-Device
-SMCJ24A
-Supplier
-LCSC
-Supplier Part
-C224045
-Manufacturer
-Littelfuse
-Manufacturer Part
-SMCJ24A
-JLCPCB Part Class
-
-Unique ID
-gge0932db9162782742
-Origin 3D Model Title
-
-Description
-
 
 *
 ]
@@ -6262,8 +6178,6 @@ DESCRIPTION
 
 Component Kind
 Standard
-Unique ID
-gge56
 Add into BOM
 no
 Convert to PCB
@@ -6274,12 +6188,10 @@ Symbol
 Test-Point
 Device
 TestPoint-1.5mm
+Unique ID
+gge56
 Name
 TP
-3D Model Title
-
-Description
-
 Reuse Block
 
 Group ID
@@ -6294,6 +6206,10 @@ Supplier
 
 Supplier Part
 Test-Point.1
+Description
+
+3D Model Title
+
 
 *
 ]
@@ -6308,8 +6224,6 @@ DESCRIPTION
 
 Component Kind
 Standard
-Unique ID
-gge57
 Add into BOM
 yes
 Convert to PCB
@@ -6322,6 +6236,8 @@ Symbol
 5.1kΩ
 Device
 FRC0603F5101TS
+Unique ID
+gge57
 Description
 
 Supplier
@@ -6356,8 +6272,6 @@ DESCRIPTION
 
 Component Kind
 Standard
-Unique ID
-gge58
 Add into BOM
 no
 Convert to PCB
@@ -6368,12 +6282,10 @@ Symbol
 Test-Point
 Device
 TestPoint-1.5mm
+Unique ID
+gge58
 Name
 TP
-3D Model Title
-
-Description
-
 Reuse Block
 
 Group ID
@@ -6388,6 +6300,10 @@ Supplier
 
 Supplier Part
 Test-Point.1
+Description
+
+3D Model Title
+
 
 *
 ]
@@ -6402,24 +6318,20 @@ DESCRIPTION
 
 Component Kind
 Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Designator
+TP3
+Symbol
+Test-Point
+Device
+TestPoint-1.5mm
 Unique ID
 gge59
-Add into BOM
-no
-Convert to PCB
-yes
-Designator
-TP3
-Symbol
-Test-Point
-Device
-TestPoint-1.5mm
 Name
 TP
-3D Model Title
-
-Description
-
 Reuse Block
 
 Group ID
@@ -6434,6 +6346,10 @@ Supplier
 
 Supplier Part
 Test-Point.1
+Description
+
+3D Model Title
+
 
 *
 ]
@@ -6448,24 +6364,20 @@ DESCRIPTION
 
 Component Kind
 Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Designator
+TP4
+Symbol
+Test-Point
+Device
+TestPoint-1.5mm
 Unique ID
 gge60
-Add into BOM
-no
-Convert to PCB
-yes
-Designator
-TP4
-Symbol
-Test-Point
-Device
-TestPoint-1.5mm
 Name
 TP
-3D Model Title
-
-Description
-
 Reuse Block
 
 Group ID
@@ -6480,6 +6392,10 @@ Supplier
 
 Supplier Part
 Test-Point.1
+Description
+
+3D Model Title
+
 
 *
 ]
@@ -6494,24 +6410,20 @@ DESCRIPTION
 
 Component Kind
 Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Designator
+TP5
+Symbol
+Test-Point
+Device
+TestPoint-1.5mm
 Unique ID
 gge61
-Add into BOM
-no
-Convert to PCB
-yes
-Designator
-TP5
-Symbol
-Test-Point
-Device
-TestPoint-1.5mm
 Name
 TP
-3D Model Title
-
-Description
-
 Reuse Block
 
 Group ID
@@ -6526,6 +6438,10 @@ Supplier
 
 Supplier Part
 Test-Point.1
+Description
+
+3D Model Title
+
 
 *
 ]
@@ -6540,8 +6456,6 @@ DESCRIPTION
 
 Component Kind
 Standard
-Unique ID
-gge62
 Add into BOM
 no
 Convert to PCB
@@ -6552,12 +6466,10 @@ Symbol
 Test-Point
 Device
 TestPoint-1.5mm
+Unique ID
+gge62
 Name
 TP
-3D Model Title
-
-Description
-
 Reuse Block
 
 Group ID
@@ -6572,6 +6484,88 @@ Supplier
 
 Supplier Part
 Test-Point.1
+Description
+
+3D Model Title
+
+
+*
+]
+[
+DESIGNATOR
+D2
+FOOTPRINT
+SMC_L6.9-W5.9-LS7.9-RD
+PARTTYPE
+SMDJ24A_C438159
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge63
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+SMDJ24A_C438159
+Designator
+D2
+Device
+SMDJ24A_C438159
+LCSC Part Name
+
+Supplier Part
+C438159
+Manufacturer
+晶导微电子
+Manufacturer Part
+SMDJ24A
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+SMC_L6.9-W5.9-LS7.9-RD
+Polarity
+
+Reverse Stand-Off Voltage (Vrwm)
+
+Clamping Voltage
+
+Peak Pulse Current (Ipp)
+
+Peak Pulse Power Dissipation (Ppp)
+
+Voltage - Breakdown
+
+Reverse Leakage Current (Ir)
+
+Number of Channels
+
+Operating Temperature
+
+level of protection
+
+Type
+
+Junction Capacitance
+
+Name
+SMDJ24A
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
 
 *
 ]
@@ -6598,15 +6592,14 @@ U9-1 ERS1HM102L25OT-1 Passive
 U10-1 ERS1HM102L25OT-1 Passive 
 U11-1 ERS1HM102L25OT-1 Passive 
 U12-1 ERS1HM102L25OT-1 Passive 
-D2-1 SMCJ24A-K Passive 
 F2-2 BSMD2410C-2300T-2 Passive 
-D3-1 SMCJ24A-K Passive 
 F1-1 5x20 BLX-A型 保险丝支架 XC-7-1 Passive 
 C42-2 HGC0805R5106K500NSLJ-2 Passive 
 C43-2 HGC0805R5106K500NSLJ-2 Passive 
 C44-2 HGC0805R5106K500NSLJ-2 Passive 
 C45-2 HGC0805R5106K500NSLJ-2 Passive 
 F4-2 BSMD1206C-1100T-2 Passive 
+D2-1 SMDJ24A_C438159-K Passive 
 )
 (
 $2N5 
@@ -6683,7 +6676,6 @@ U9-2 ERS1HM102L25OT-2 Passive
 U10-2 ERS1HM102L25OT-2 Passive 
 U11-2 ERS1HM102L25OT-2 Passive 
 U12-2 ERS1HM102L25OT-2 Passive 
-D2-2 SMCJ24A-A Passive 
 C7-1 CL10A106MA8NRNC-1 Passive 
 U15-2 LV2862XLVDDCR-GND Passive 
 C15-1 HGC0805R5106K500NSLJ-1 Passive 
@@ -6692,7 +6684,6 @@ D1-2 DS210W-A Passive
 C8-1 CL10B103KB8NNNC-1 Input   
 D7-2 SMCJ33A-A Passive 
 C10-1 CL10B104KB8NNNC-1 Passive 
-D3-2 SMCJ24A-A Passive 
 C17-1 0805X5R226M160NT-1 Passive 
 H1-3 2.54-1x6P直针-3 Input   
 SW5-1 TS-1107ST-S26-1 Passive 
@@ -6725,6 +6716,7 @@ C47-1 CL10B104KB8NNNC-1 Input
 D12-1 BAT54S-1 Passive 
 TP5-1 TestPoint-1.5mm-1 Passive 
 TP6-1 TestPoint-1.5mm-1 Passive 
+D2-2 SMDJ24A_C438159-A Passive 
 )
 (
 DRVOCP_VREF 
