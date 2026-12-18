@@ -12,7 +12,7 @@ A general-purpose board for running a 12 V brushed DC motor. It does three thing
 
 Inside: an STM32F107 microcontroller, a TI DRV8701 gate driver, an H-bridge of eight MOSFETs and an INA381 current amplifier.
 
-> **Status: v1j, 18 Dec 2026. The board has not been built yet and there is no firmware for it.**
+> **Status: v1k, 18 Dec 2026. The board has not been built yet and there is no firmware for it.**
 > The design was checked from the files only (schematic, Gerber, netlist, DRC). The currents below are design targets, not measurements. The pictures are 3D renders, not photos.
 
 | Parameter | Value |
@@ -164,7 +164,7 @@ Other pins: RUN lamp PB11, STOP lamp PE6, RUN button PD8, EEPROM AT24C02 on PB8 
 
 Notes for anyone who wants to review the board, a person or an AI agent.
 
-**Source of truth for connections:** the netlist [PCB_PWM_v1j_netlist_protel2.net](hardware/schematic/PCB_PWM_v1j_netlist_protel2.net), [nets.md](hardware/schematic/nets.md) and [pins.csv](hardware/schematic/pins.csv). The PDF schematic is for reading. The EasyEDA project has the same schematic and board.
+**Source of truth for connections:** the netlist [PCB_PWM_v1k_netlist_protel2.net](hardware/schematic/PCB_PWM_v1k_netlist_protel2.net), [nets.md](hardware/schematic/nets.md) and [pins.csv](hardware/schematic/pins.csv). The PDF schematic is for reading. The EasyEDA project has the same schematic and board.
 
 **Expected numbers.** If you count something else, something is wrong.
 
@@ -175,7 +175,8 @@ Notes for anyone who wants to review the board, a person or an AI agent.
 | Connected pins | 374 (368 on parts, 6 on test points) |
 | JLCPCB BOM | 50 LCSC part numbers; the F1 fuse link is bought separately |
 | Placement file (CPL) | 123 rows, **all on the top side** |
-| DRC | 16 messages, all expected: 8 silkscreen polarity lines inside the footprints of U9–U12 and 8 at the Kelvin pads of RSHUNT. Any other message is a real problem |
+| DRC | 16 messages, all expected: 8 silkscreen polarity lines inside the footprints of U9–U12 and 8 at the Kelvin pads of RSHUNT. The full list is in [DRC_report.txt](hardware/checks/DRC_report.txt). Any other message is a real problem |
+| Ground vias under the shunt | 107 in the top ground pour around RSHUNT (one more or less depending on where you draw the area) |
 | Copper against the netlist | no opens. The only joined nets are the Kelvin connections of RSHUNT: SP and SP2 with `$2N13`, SN and SN2 with GND |
 | Bottom side | no SMD parts and no bottom paste layer in the Gerber. Only through-hole leads come out: X1–X5, H1, H2, U9–U12 and the F1 holder, up to 3.4 mm |
 
@@ -188,7 +189,23 @@ Notes for anyone who wants to review the board, a person or an AI agent.
 5. Placement: rotation and pin 1 of every part in the CPL against its footprint.
 6. The firmware requirements in "What the firmware must do".
 
+**Not verified yet:**
+
+- stock of D2 (LCSC C438159) at the JLCPCB warehouse at the time of ordering;
+- rotation of D2 in the JLCPCB assembly preview: the cathode band must face U10;
+- voltage spikes on VCC and the temperature near the shunt at 15 A: only on a built board. VCC spikes on the drains of Q1 and Q5, measured against the low-side sources, should stay below 20 V.
+
 `hardware/checks/pcb_state.json` lists every part with its pads and nets, every track, via and pour. Coordinates there are in mil, in the EasyEDA coordinate system.
+
+## Changes in v1k (18 Dec 2026)
+
+Fixes after an independent review of v1j. The circuit and all connections are unchanged; all SMD parts stay on the top side.
+
+- **D2 anode** is joined to ground with solid copper (a 2.54 mm track to three ground vias) instead of four 0.25 mm thermal spokes. The ground pads of C42–C45 are also joined with solid copper.
+- **C42 and C43** moved 0.8 mm away from terminal X1: the gap to the X1 housing is now about 1.3 mm. They stay at the input next to D2 and work as an input filter.
+- **C44 and C45** moved next to the ground end of the shunt RSHUNT: about 3 mm to RSHUNT pin 2 through solid copper. VCC reaches them through one via and a 1 mm track on the bottom layer into the bottom VCC pour.
+- To make room, 41 ground vias under C44 and C45 were removed and 12 were added nearby. The 6 VCC vias near Q5 and Q6 removed in v1j are back.
+- The "Bottom" notes and dashed frames were removed from the schematic.
 
 ## Changes in v1j (18 Dec 2026)
 

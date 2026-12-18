@@ -1,14 +1,22 @@
-EasyEDA Pro DRC, PCB_PWM v1j, 2026-12-18. Coordinates x, y in units of 10 mil.
-16 messages, all expected: polarity lines inside the footprints of U9-U12 and the Kelvin pads of RSHUNT.
+EasyEDA Pro DRC, PCB_PWM v1k, 2026-12-18. Coordinates x, y in units of 10 mil.
+Full list, 16 messages, all expected: 8 silkscreen polarity lines inside the footprints of U9-U12 (Line to TH Pad) and 4 + 4 at the Kelvin pads and tracks of RSHUNT.
+
 8 ('Clearance Error in the same footprint', 'Line to TH Pad', '')
      (['Line: e3', 'TH Pad(GND): U9_2'], '0mil', 'Top Layer', ['e2280e11', 'e2280e13'], {'x': 774.9, 'y': -428.09999999999997})
      (['Line: e4', 'TH Pad(VCC): U9_1'], '0mil', 'Top Layer', ['e2280e12', 'e2280e14'], {'x': 774.9, 'y': -398.573})
      (['Line: e3', 'TH Pad(GND): U11_2'], '0mil', 'Top Layer', ['e2300e11', 'e2300e13'], {'x': 774.9, 'y': -526.9999999999999})
+     (['Line: e4', 'TH Pad(VCC): U11_1'], '0mil', 'Top Layer', ['e2300e12', 'e2300e14'], {'x': 774.9, 'y': -556.5269999999999})
+     (['Line: e3', 'TH Pad(GND): U10_2'], '0mil', 'Top Layer', ['9c7bdcedc7f0a15ae11', '9c7bdcedc7f0a15ae13'], {'x': 812.4, 'y': -329.00000000000006})
+     (['Line: e4', 'TH Pad(VCC): U10_1'], '0mil', 'Top Layer', ['9c7bdcedc7f0a15ae12', '9c7bdcedc7f0a15ae14'], {'x': 812.4, 'y': -358.52700000000004})
+     (['Line: e3', 'TH Pad(GND): U12_2'], '0mil', 'Top Layer', ['15ffd61f74faa4bae11', '15ffd61f74faa4bae13'], {'x': 742.4, 'y': -329.00000000000006})
+     (['Line: e4', 'TH Pad(VCC): U12_1'], '0mil', 'Top Layer', ['15ffd61f74faa4bae12', '15ffd61f74faa4bae14'], {'x': 742.4, 'y': -358.52700000000004})
 4 ('Clearance Error', 'SMD Pad to Track', '')
      (['Track(SN2): e964', 'SMD Pad(GND): RSHUNT_2'], '0mil', 'Top Layer', ['e981', 'e1152e8'], {'x': 784.8325, 'y': -476.55})
      (['Track(SN): e965', 'SMD Pad(GND): RSHUNT_2'], '0mil', 'Top Layer', ['e982', 'e1152e8'], {'x': 784.8325, 'y': -478.55})
      (['Track(SP2): e976', 'SMD Pad($2N13): RSHUNT_1'], '0mil', 'Top Layer', ['e993', 'e1152e9'], {'x': 800.9675, 'y': -478.55})
+     (['Track(SP): e985', 'SMD Pad($2N13): RSHUNT_1'], '0mil', 'Top Layer', ['e1002', 'e1152e9'], {'x': 800.9675, 'y': -476.55})
 4 ('Clearance Error in the same footprint', 'SMD Pad to SMD Pad', '')
      (['SMD Pad(GND): RSHUNT_2', 'SMD Pad(SN2): RSHUNT_4'], '0mil', 'Top Layer', ['e1152e8', 'e1152e7'], {'x': 776.891, 'y': -484.04605000000004})
      (['SMD Pad(GND): RSHUNT_2', 'SMD Pad(SN): RSHUNT_6'], '0mil', 'Top Layer', ['e1152e8', 'e1152e6'], {'x': 776.891, 'y': -484.04605000000004})
      (['SMD Pad($2N13): RSHUNT_1', 'SMD Pad(SP): RSHUNT_3'], '0mil', 'Top Layer', ['e1152e9', 'e1152e5'], {'x': 801.035, 'y': -476.25})
+     (['SMD Pad($2N13): RSHUNT_1', 'SMD Pad(SP2): RSHUNT_5'], '0mil', 'Top Layer', ['e1152e9', 'e1152e4'], {'x': 801.035, 'y': -478.25})

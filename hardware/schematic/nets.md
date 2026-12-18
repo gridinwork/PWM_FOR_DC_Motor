@@ -1,4 +1,4 @@
-# PCB_PWM v1j netlist by net
+# PCB_PWM v1k netlist by net
 
 Exported from EasyEDA Pro, 2026-12-18. Format: designator.pin(pin name). Nets like `$2N13` have no name on the schematic.
 

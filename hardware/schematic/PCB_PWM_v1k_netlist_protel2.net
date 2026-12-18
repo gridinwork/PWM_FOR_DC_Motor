@@ -6502,8 +6502,6 @@ DESCRIPTION
 
 Component Kind
 Standard
-Unique ID
-gge63
 Add into BOM
 yes
 Convert to PCB
@@ -6560,6 +6558,8 @@ Name
 SMDJ24A
 Description
 
+Unique ID
+gge63
 Reuse Block
 
 Group ID
