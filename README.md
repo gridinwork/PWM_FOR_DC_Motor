@@ -12,7 +12,7 @@ A general-purpose board for running a 12 V brushed DC motor. It does three thing
 
 Inside: an STM32F107 microcontroller, a TI DRV8701 gate driver, an H-bridge of eight MOSFETs and an INA381 current amplifier.
 
-> **Status: v1m, 18 Dec 2026. The board has not been built yet and there is no firmware for it.**
+> **Status: v1n, 18 Dec 2026. The board has not been built yet and there is no firmware for it.**
 > The design was checked from the files only (schematic, Gerber, netlist, DRC). The currents below are design targets, not measurements. The pictures are 3D renders, not photos.
 
 | Parameter | Value |
@@ -27,7 +27,7 @@ Inside: an STM32F107 microcontroller, a TI DRV8701 gate driver, an H-bridge of e
 | Protection | emergency stop in hardware, two overcurrent circuits, supply voltage and MOSFET temperature sensing, fuses, TVS diodes |
 | Supply capacitors | 4 × 1000 µF, 50 V |
 | Board | 112.75 × 74.93 × 1.6 mm, 2 layers, 1 oz copper |
-| Parts | 130 on the board, all with LCSC part numbers, **all SMD parts on the top side** |
+| Parts | 131 on the board, all with LCSC part numbers, **all SMD parts on the top side** |
 
 ## How it works
 
@@ -100,7 +100,7 @@ While the bridge brakes, the current does not pass through the shunt, so neither
 Use a latching button with one NC and one NO contact. Both contacts get +12 V from X5 pin 1.
 
 - **NC contact (pin 2)** feeds `ESTOP_OK`, which drives nSLEEP of the driver and pin PE4. Contact open means the driver is off and the motor coasts. D11 also pulls PB12 low, so the timer can block the PWM at the same moment.
-- **Q14 and Q13 watch the driver supply.** Q14 (P-MOSFET) compares VM_DRV with VCC. If VM is 0.5–1.5 V or more below VCC, for example when fuse F4 has blown or its PTC has tripped, Q14 turns on Q13 (N-MOSFET), and Q13 pulls `ESTOP_OK` to ground. The DRV8701 datasheet (p. 27, figure 33) does not allow nSLEEP to be high without a proper VM.
+- **Q14 and Q13 watch the driver supply.** Q14 (P-MOSFET) compares VM_DRV with VCC. If VM is 0.5–1.5 V or more below VCC, for example when fuse F4 has blown or while VM is still decaying, Q14 turns on Q13 (N-MOSFET), and Q13 pulls `ESTOP_OK` to ground. The DRV8701 datasheet (p. 27, figure 33) does not allow nSLEEP to be high without a proper VM.
 - **NO contact (pin 3)** feeds `ESTOP_NO` (pin PE2) and lets the firmware check the button.
 
 | PE4 | PE2 | Meaning | Action |
@@ -165,17 +165,17 @@ Other pins: RUN lamp PB11, STOP lamp PE6, RUN button PD8, EEPROM AT24C02 on PB8 
 
 Notes for anyone who wants to review the board, a person or an AI agent.
 
-**Source of truth for connections:** the netlist [PCB_PWM_v1m_netlist_protel2.net](hardware/schematic/PCB_PWM_v1m_netlist_protel2.net), [nets.md](hardware/schematic/nets.md) and [pins.csv](hardware/schematic/pins.csv). The PDF schematic is for reading. The EasyEDA project has the same schematic and board.
+**Source of truth for connections:** the netlist [PCB_PWM_v1n_netlist_protel2.net](hardware/schematic/PCB_PWM_v1n_netlist_protel2.net), [nets.md](hardware/schematic/nets.md) and [pins.csv](hardware/schematic/pins.csv). The PDF schematic is for reading. The EasyEDA project has the same schematic and board.
 
 **Expected numbers.** If you count something else, something is wrong.
 
 | What | Value |
 |---|---|
-| Parts | 130, plus 6 test points TP1–TP6 (bare pads, not in the BOM and not in the placement file) |
+| Parts | 131, plus 6 test points TP1–TP6 (bare pads, not in the BOM and not in the placement file) |
 | Nets | 77 |
-| Connected pins | 390 (384 on parts, 6 on test points) |
-| JLCPCB BOM | 53 LCSC part numbers; the F1 fuse link is bought separately |
-| Placement file (CPL) | 130 rows, **all on the top side** |
+| Connected pins | 392 (386 on parts, 6 on test points) |
+| JLCPCB BOM | 55 LCSC part numbers; the F1 fuse link is bought separately |
+| Placement file (CPL) | 131 rows, **all on the top side** |
 | DRC | 16 messages, all expected: 8 silkscreen polarity lines inside the footprints of U9–U12 and 8 at the Kelvin pads of RSHUNT. The full list is in [DRC_report.txt](hardware/checks/DRC_report.txt). Any other message is a real problem |
 | Ground vias under the shunt | 107 in the top ground pour around RSHUNT (one more or less depending on where you draw the area) |
 | Copper against the netlist | no opens. The only joined nets are the Kelvin connections of RSHUNT: SP and SP2 with `$2N13`, SN and SN2 with GND |
@@ -192,17 +192,25 @@ Notes for anyone who wants to review the board, a person or an AI agent.
 
 **Not verified yet:**
 
-- stock of D2 (LCSC C438159), Q14 (C15127), Q13 (C37130), D13 (C2103) and R57 (C160067) at the JLCPCB warehouse at the time of ordering;
+- stock of D2 (LCSC C438159), Q14 (C15127), Q13 (C37130), D13 (C2103), D14 (C43490) and R57 (C160067) at the JLCPCB warehouse at the time of ordering;
 - the VM monitor on a built board: with F4 removed and 11–14.8 V at X1, TP4 must be below 0.1 V; with VM fed below VCC, TP4 must drop before VCC − VM reaches 1.9 V (11 V input);
 - rotation of D2 in the JLCPCB assembly preview: the cathode band must face U10;
 - voltage spikes on VCC and the temperature near the shunt at 15 A: only on a built board. VCC spikes on the drains of Q1 and Q5, measured against the low-side sources, should stay below 20 V.
 
 `hardware/checks/pcb_state.json` lists every part with its pads and nets, every track, via and pour. Coordinates there are in mil, in the EasyEDA coordinate system.
 
+## Changes in v1n (18 Dec 2026)
+
+Fixes after the review of v1m:
+- **D14 BZT52C18 (18 V)** across Q14 (cathode on VCC, anode on VM_FLT). Without it, a 38.9 V surge clamped by D2 would put up to 38.9 V across the closed Q14, whose limit is 30 V. Now VDS of Q14 stays at or below 19.1 V. During such a surge D14 conducts, Q13 turns on and the driver sleeps for the duration of the surge.
+- **R62 30 kΩ / R63 10 kΩ** instead of 100 kΩ / 33 kΩ: lower node impedance, so the leakage of Q14 when hot cannot turn on Q13 (0.19 V at 25 µA instead of up to 1.3 V).
+- F4 is a time-lag fuse, not a PTC; descriptions corrected. Unused encoder notes removed from the schematic.
+- The board is not yet approved by the reviewer for v1n.
+
 ## Changes in v1m (18 Dec 2026)
 
 - **Fix: the VM monitor of v1l did not work.** In v1l a P-MOSFET (Q13 AO3401A) with its gate and drain at ground had to pull nSLEEP low when VM was missing. Such a switch cannot pull its source below its own threshold, 0.5–1.3 V, while nSLEEP needs ≤ 0.8 V for a guaranteed low. Found by two independent reviews.
-- **New circuit:** Q14 (AO3401A) compares VM_DRV with VCC: source on VCC, gate on VM_DRV through R61 100 kΩ, D13 BZT52C10 (10 V) and C48 10 nF between gate and source. When VM is 0.5–1.5 V or more below VCC (F4 blown or the PTC tripped), Q14 turns on and drives the gate of **Q13 (AO3422, N-channel)** through R62 100 kΩ / R63 33 kΩ to 2.7–3.7 V. Q13 pulls `ESTOP_OK` (nSLEEP) to about 2 mV. This acts before the limit of the DRV8701 datasheet, figure 33 (at 11 V input VM may sag by 1.9 V). In normal work VCC − VM is about 10 mV, so Q14 stays off.
+- **New circuit:** Q14 (AO3401A) compares VM_DRV with VCC: source on VCC, gate on VM_DRV through R61 100 kΩ, D13 BZT52C10 (10 V) and C48 10 nF between gate and source. When VM is 0.5–1.5 V or more below VCC (F4 blown or VM still decaying), Q14 turns on and drives the gate of **Q13 (AO3422, N-channel)** through R62 30 kΩ / R63 10 kΩ (v1n) to 2.7–3.8 V. Q13 pulls `ESTOP_OK` (nSLEEP) to about 2 mV. This acts before the limit of the DRV8701 datasheet, figure 33 (at 11 V input VM may sag by 1.9 V). In normal work VCC − VM is about 10 mV, so Q14 stays off.
 - R57 now uses the matching library part for KOA RK73H2ATTD1501F (in v1l only the part numbers were changed).
 - The unused display note was removed from the schematic.
 

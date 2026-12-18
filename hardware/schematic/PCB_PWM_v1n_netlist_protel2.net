@@ -6865,142 +6865,6 @@ Channel ID
 ]
 [
 DESIGNATOR
-R62
-FOOTPRINT
-R0603
-PARTTYPE
-FRC0603F1003TS
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Symbol
-FRC0603F1003TS
-Designator
-R62
-Device
-FRC0603F1003TS
-Unique ID
-gge69
-LCSC Part Name
-
-Supplier Part
-C2906980
-Manufacturer
-FOJAN(富捷)
-Manufacturer Part
-FRC0603F1003TS
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Supplier
-LCSC
-3D Model Title
-R0603
-Type
-
-Value
-
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Name
-100kΩ
-Description
-
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-R63
-FOOTPRINT
-R0603
-PARTTYPE
-ERJPA3F3302V
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Symbol
-ERJPA3F3302V
-Designator
-R63
-Supplier
-LCSC
-Supplier Part
-C441929
-Manufacturer
-PANASONIC(松下)
-Manufacturer Part
-ERJPA3F3302V
-Value
-
-JLCPCB Part Class
-
-Device
-ERJPA3F3302V
-LCSC Part Name
-
-Supplier Footprint
-
-Datasheet
-
-3D Model Title
-R0603
-Type
-
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Name
-33kΩ
-Description
-
-Unique ID
-gge70
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
 R57
 FOOTPRINT
 R0805
@@ -7010,8 +6874,6 @@ DESCRIPTION
 
 Component Kind
 Standard
-Unique ID
-gge71
 Add into BOM
 yes
 Convert to PCB
@@ -7058,6 +6920,216 @@ Name
 1.5kΩ
 Description
 
+Unique ID
+gge71
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+D14
+FOOTPRINT
+SOD-123_L2.8-W1.8-LS3.7-RD
+PARTTYPE
+BZT52C18_C43490
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge72
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+BZT52C18
+Designator
+D14
+Device
+BZT52C18_C43490
+LCSC Part Name
+
+Supplier Part
+C43490
+Manufacturer
+CJ(江苏长电/长晶)
+Manufacturer Part
+BZT52C18
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+SOD-123_L2.8-W1.8-LS3.7-RD
+Diode Configuration
+
+Zener Voltage(Nom)
+
+Reverse Leakage Current (Ir)
+
+Zener Voltage(Range)
+
+Pd - Power Dissipation
+
+Impedance(Zzt)
+
+Impedance(Zzk)
+
+Operating Junction Temperature Range
+
+Tolerance
+
+Name
+BZT52C18
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R62
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF3002T5E
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge73
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF3002T5E
+Designator
+R62
+Supplier
+LCSC
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF3002T5E
+Supplier Part
+C22984
+Value
+
+JLCPCB Part Class
+
+Device
+0603WAF3002T5E
+LCSC Part Name
+
+Supplier Footprint
+
+Datasheet
+
+3D Model Title
+R0603
+Type
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Name
+30kΩ
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R63
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+gge74
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+RK73H1JTTD1002F
+Designator
+R63
+Device
+RK73H1JTTD1002F
+LCSC Part Name
+
+Supplier Part
+C130232
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Name
+10kΩ
+Description
+
 Reuse Block
 
 Group ID
@@ -7101,6 +7173,7 @@ D2-1 SMDJ24A_C438159-K Passive
 Q14-2 AO3401A_C15127-S Passive 
 D13-1 BZT52C10_C2103-K Input   
 C48-1 CL10B103KB8NNNC-1 Input   
+D14-1 BZT52C18_C43490-C Passive 
 )
 (
 $2N5 
@@ -7220,7 +7293,7 @@ TP5-1 TestPoint-1.5mm-1 Passive
 TP6-1 TestPoint-1.5mm-1 Passive 
 D2-2 SMDJ24A_C438159-A Passive 
 Q13-2 AO3422-S Passive 
-R63-2 ERJPA3F3302V-2 Input   
+R63-2 RK73H1JTTD1002F-2 Input   
 )
 (
 DRVOCP_VREF 
@@ -7673,7 +7746,8 @@ R57-1 RK73H2ATTD1501F-1 Passive
 (
 VM_FLT 
 Q14-3 AO3401A_C15127-D Passive 
-R62-1 FRC0603F1003TS-1 Passive 
+D14-2 BZT52C18_C43490-A Passive 
+R62-1 0603WAF3002T5E-1 Input   
 )
 (
 VM_SNS 
@@ -7685,6 +7759,6 @@ C48-2 CL10B103KB8NNNC-2 Input
 (
 VM_KILL 
 Q13-1 AO3422-G Passive 
-R62-2 FRC0603F1003TS-2 Passive 
-R63-1 ERJPA3F3302V-1 Input   
+R62-2 0603WAF3002T5E-2 Input   
+R63-1 RK73H1JTTD1002F-1 Input   
 )

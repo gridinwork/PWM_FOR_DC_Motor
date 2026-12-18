@@ -1,4 +1,4 @@
-# PCB_PWM v1m netlist by net
+# PCB_PWM v1n netlist by net
 
 Exported from EasyEDA Pro, 2026-12-18. Format: designator.pin(pin name). Nets like `$2N13` have no name on the schematic.
 
@@ -71,13 +71,13 @@ Exported from EasyEDA Pro, 2026-12-18. Format: designator.pin(pin name). Nets li
 | `SWDIO` | 2 | H1.4, U7.72(PA13) |
 | `SWO` | 2 | H1.6, U7.89(PB3) |
 | `TX4` | 2 | H2.3, U7.78(PC10) |
-| `VCC` | 19 | C42.2, C43.2, C44.2, C45.2, C48.1, D2.1(K), D13.1(K), F1.1, F2.2, F4.2, Q1.5(D), Q2.5(D), Q5.5(D), Q6.5(D), Q14.2(S), U9.1, U10.1, U11.1, U12.1 |
+| `VCC` | 20 | C42.2, C43.2, C44.2, C45.2, C48.1, D2.1(K), D13.1(K), D14.1(C), F1.1, F2.2, F4.2, Q1.5(D), Q2.5(D), Q5.5(D), Q6.5(D), Q14.2(S), U9.1, U10.1, U11.1, U12.1 |
 | `VCC2` | 8 | C11.2, C15.2, C41.2, D4.1(C), F3.1, R5.2, R7.2, U15.5(VIN) |
 | `VCC_F` | 3 | D4.2(A), D7.1(K), F1.2 |
 | `VCC_IN` | 2 | F2.1, X1.1 |
 | `VDDA` | 6 | C24.1, C25.2, C27.2, L3.1, U7.21(VREF+), U7.22(VDDA) |
 | `VM_DRV` | 9 | C9.1, C35.2, C37.2, C38.2, C40.2, F4.1, R61.1, TP1.1, U2.1(VM) |
-| `VM_FLT` | 2 | Q14.3(D), R62.1 |
+| `VM_FLT` | 3 | D14.2(A), Q14.3(D), R62.1 |
 | `VM_KILL` | 3 | Q13.1(G), R62.2, R63.1 |
 | `VM_SNS` | 4 | C48.2, D13.2(A), Q14.1(G), R61.2 |
 | `VSENSE` | 4 | C8.2, R5.1, R10.2, U7.26(PA3) |
