@@ -5443,11 +5443,11 @@ R57
 Supplier
 LCSC
 Manufacturer
-UNI-ROYAL(厚声)
+KOA
 Manufacturer Part
-0805W8F1501T5E
+RK73H2ATTD1501F
 Supplier Part
-C4310
+C160067
 Value
 
 JLCPCB Part Class
@@ -6512,24 +6512,32 @@ Designator
 D2
 Device
 SMDJ24A_C438159
-LCSC Part Name
+Unique ID
+gge63
+Name
+SMDJ24A
+Reuse Block
 
-Supplier Part
-C438159
+Group ID
+
+Channel ID
+
 Manufacturer
 晶导微电子
 Manufacturer Part
 SMDJ24A
+Supplier
+LCSC
+Supplier Part
+C438159
+LCSC Part Name
+
 Supplier Footprint
 
 JLCPCB Part Class
 
 Datasheet
 
-Supplier
-LCSC
-3D Model Title
-SMC_L6.9-W5.9-LS7.9-RD
 Polarity
 
 Reverse Stand-Off Voltage (Vrwm)
@@ -6554,12 +6562,218 @@ Type
 
 Junction Capacitance
 
+Description
+
+3D Model Title
+SMC_L6.9-W5.9-LS7.9-RD
+
+*
+]
+[
+DESIGNATOR
+Q13
+FOOTPRINT
+SOT-23_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+AO3401A_C15127
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+AO3401A
+Designator
+Q13
+Device
+AO3401A_C15127
+LCSC Part Name
+
+Supplier Part
+C15127
+Manufacturer
+AOS
+Manufacturer Part
+AO3401A
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+Number
+
+Drain to Source Voltage
+
+Current - Continuous Drain(Id)
+
+RDS(on)
+
+Pd - Power Dissipation
+
+Gate Threshold Voltage (Vgs(th))
+
+Gate Charge(Qg)
+
+Input Capacitance(Ciss)
+
+Reverse Transfer Capacitance (Crss@Vds)
+
+Operating Temperature
+
+Type
+
+Output Capacitance(Coss)
+
 Name
-SMDJ24A
+AO3401A
 Description
 
 Unique ID
-gge63
+gge64
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R61
+FOOTPRINT
+R0603
+PARTTYPE
+ERJPA3F3302V
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+ERJPA3F3302V
+Designator
+R61
+Supplier
+LCSC
+Supplier Part
+C441929
+Manufacturer
+PANASONIC(松下)
+Manufacturer Part
+ERJPA3F3302V
+Value
+
+JLCPCB Part Class
+
+Device
+ERJPA3F3302V
+LCSC Part Name
+
+Supplier Footprint
+
+Datasheet
+
+3D Model Title
+R0603
+Type
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Name
+33kΩ
+Description
+
+Unique ID
+gge65
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R62
+FOOTPRINT
+R0603
+PARTTYPE
+RK73H1JTTD1002F
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+RK73H1JTTD1002F
+Designator
+R62
+Device
+RK73H1JTTD1002F
+Unique ID
+gge66
+LCSC Part Name
+
+Supplier Part
+C130232
+Manufacturer
+KOA
+Manufacturer Part
+RK73H1JTTD1002F
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Name
+10kΩ
+Description
+
 Reuse Block
 
 Group ID
@@ -6617,6 +6831,7 @@ C9-1 CL10B105KB8NQNC-1 Passive
 C40-2 CL10B104KB8NNNC-2 Input   
 F4-1 BSMD1206C-1100T-1 Passive 
 TP1-1 TestPoint-1.5mm-1 Passive 
+R61-1 ERJPA3F3302V-1 Input   
 )
 (
 $2N124 
@@ -6717,6 +6932,8 @@ D12-1 BAT54S-1 Passive
 TP5-1 TestPoint-1.5mm-1 Passive 
 TP6-1 TestPoint-1.5mm-1 Passive 
 D2-2 SMDJ24A_C438159-A Passive 
+Q13-3 AO3401A_C15127-D Passive 
+R62-2 RK73H1JTTD1002F-2 Input   
 )
 (
 DRVOCP_VREF 
@@ -6760,6 +6977,7 @@ R58-1 0603WAF4700T5E-1 Input
 C46-2 CL10B104KB8NNNC-2 Input   
 D11-3 BAT54S-3 Passive 
 TP4-1 TestPoint-1.5mm-1 Passive 
+Q13-2 AO3401A_C15127-S Passive 
 )
 (
 DRV_IN2 
@@ -7164,4 +7382,10 @@ X5-2 DB125-2.54-3P-GN-S-2 Passive
 ESTOP_NO_IN 
 R59-1 0805W8F1501T5E-1 Input   
 X5-3 DB125-2.54-3P-GN-S-3 Passive 
+)
+(
+VM_OK 
+Q13-1 AO3401A_C15127-G Passive 
+R61-2 ERJPA3F3302V-2 Input   
+R62-1 RK73H1JTTD1002F-1 Input   
 )

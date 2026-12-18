@@ -27,11 +27,12 @@ The PDF files belong to the manufacturers and are not copied here. Each link ope
 | L4 | YNR6045-220M | YJYCOIN | [C341068](https://jlcpcb.com/partdetail/C341068) |
 | Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8 | WSD60N10GDN56 | Winsok | [C719101](https://jlcpcb.com/partdetail/C719101) |
 | Q11, Q12 | AO3422 | AOS | [C37130](https://jlcpcb.com/partdetail/C37130) |
+| Q13 | AO3401A | AOS | [C15127](https://jlcpcb.com/partdetail/C15127) |
 | R1, R26, R49 | FRC0603F5101TS | FOJAN | [C2907044](https://jlcpcb.com/partdetail/C2907044) |
-| R3, R13, R14, R15, R20, R21, R30, R31, R35, R36, R46 | RK73H1JTTD1002F | KOA | [C130232](https://jlcpcb.com/partdetail/C130232) |
+| R3, R13, R14, R15, R20, R21, R30, R31, R35, R36, R46, R62 | RK73H1JTTD1002F | KOA | [C130232](https://jlcpcb.com/partdetail/C130232) |
 | R4 | KNTC0603/10KJ3950 | KUU | [C20612968](https://jlcpcb.com/partdetail/C20612968) |
 | R5, R7, R50, R51, R54 | FRC0603F1003TS | FOJAN | [C2906980](https://jlcpcb.com/partdetail/C2906980) |
-| R8 | ERJPA3F3302V | PANASONIC | [C441929](https://jlcpcb.com/partdetail/C441929) |
+| R8, R61 | ERJPA3F3302V | PANASONIC | [C441929](https://jlcpcb.com/partdetail/C441929) |
 | R10 | 0603WAF9101T5E | UNI-ROYAL | [C23260](https://jlcpcb.com/partdetail/C23260) |
 | R11, R12 | SCR0603F5R6 | VO | [C3016202](https://jlcpcb.com/partdetail/C3016202) |
 | R16 | RC0603FR-071ML | YAGEO | [C105578](https://jlcpcb.com/partdetail/C105578) |
@@ -40,7 +41,8 @@ The PDF files belong to the manufacturers and are not copied here. Each link ope
 | R47, R48 | 0603WAF1000T5E | UNI-ROYAL | [C22775](https://jlcpcb.com/partdetail/C22775) |
 | R52, R53 | 0805W8F0000T5E | UNI-ROYAL | [C17477](https://jlcpcb.com/partdetail/C17477) |
 | R55, R56 | 1206W4F6200T5E | UNI-ROYAL | [C17973](https://jlcpcb.com/partdetail/C17973) |
-| R57, R59 | 0805W8F1501T5E | UNI-ROYAL | [C4310](https://jlcpcb.com/partdetail/C4310) |
+| R57 | RK73H2ATTD1501F | KOA | [C160067](https://jlcpcb.com/partdetail/C160067) |
+| R59 | 0805W8F1501T5E | UNI-ROYAL | [C4310](https://jlcpcb.com/partdetail/C4310) |
 | RIDRIVE | RC0603FR-0768KL | YAGEO | [C114633](https://jlcpcb.com/partdetail/C114633) |
 | RSHUNT | FPM253WFR004TM | FOJAN | [C48533612](https://jlcpcb.com/partdetail/C48533612) |
 | SW5 | TS-1107ST-S26 | JXTCONN | [C42420257](https://jlcpcb.com/partdetail/C42420257) |

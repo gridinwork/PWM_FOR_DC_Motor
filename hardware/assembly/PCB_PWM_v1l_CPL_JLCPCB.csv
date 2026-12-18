@@ -1,6 +1,6 @@
 ﻿Designator,Mid X,Mid Y,Layer,Rotation
 RSHUNT,86.106mm,-45.72mm,Top,0
-H2,12.573mm,-6.35mm,Top,90
+H2,14.573mm,-6.35mm,Top,90
 C16,40.513mm,-36.703mm,Top,0
 C9,69.088mm,-41.529mm,Top,180
 D8,62.738mm,-4.826mm,Top,90
@@ -122,3 +122,6 @@ X5,7.645mm,-33.007mm,Top,270
 R37,64.389mm,-4.826mm,Top,90
 R49,18.059mm,-17.437mm,Top,180
 D2,103.911mm,-6.083mm,Top,0
+Q13,56.921mm,-47.866mm,Top,180
+R61,55.931mm,-45.072mm,Top,270
+R62,54mm,-46.926mm,Top,180
