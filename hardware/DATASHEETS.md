@@ -7,7 +7,7 @@ The PDF files belong to the manufacturers and are not copied here. Each link ope
 | C1, C3, C4, C9, C24, C41 | CL10B105KB8NQNC | SAMSUNG | [C5199872](https://jlcpcb.com/partdetail/C5199872) |
 | C2, C5, C6, C10, C12, C18, C20, C21, C22, C23, C27, C29, C30, C39, C40, C46, C47 | CL10B104KB8NNNC | SAMSUNG | [C1591](https://jlcpcb.com/partdetail/C1591) |
 | C7, C25 | CL10A106MA8NRNC | SAMSUNG | [C96446](https://jlcpcb.com/partdetail/C96446) |
-| C8, C19 | CL10B103KB8NNNC | SAMSUNG | [C1589](https://jlcpcb.com/partdetail/C1589) |
+| C8, C19, C48 | CL10B103KB8NNNC | SAMSUNG | [C1589](https://jlcpcb.com/partdetail/C1589) |
 | C11, C15, C35, C37, C38, C42, C43, C44, C45 | HGC0805R5106K500NSLJ | Chinocera | [C22367830](https://jlcpcb.com/partdetail/C22367830) |
 | C16 | TCC0603X7R103K251CT | CCTC | [C282517](https://jlcpcb.com/partdetail/C282517) |
 | C17 | 0805X5R226M160NT | AIDE | [C49326686](https://jlcpcb.com/partdetail/C49326686) |
@@ -17,6 +17,7 @@ The PDF files belong to the manufacturers and are not copied here. Each link ope
 | D7 | SMCJ33A | Littelfuse | [C224049](https://jlcpcb.com/partdetail/C224049) |
 | D8 | YLED0603G | YONGYUTAI | [C19273151](https://jlcpcb.com/partdetail/C19273151) |
 | D9, D10, D11, D12 | BAT54S | BORN | [C266597](https://jlcpcb.com/partdetail/C266597) |
+| D13 | BZT52C10 | CJ | [C2103](https://jlcpcb.com/partdetail/C2103) |
 | F1 | 5x20 BLX-A fuse holder XC-7 | xcfuse | [C3131](https://jlcpcb.com/partdetail/C3131) |
 | F2 | BSMD2410C-2300T | BHFUSE | [C49305068](https://jlcpcb.com/partdetail/C49305068) |
 | F3 | BSMD1206-010-60V | BHFUSE | [C883116](https://jlcpcb.com/partdetail/C883116) |
@@ -27,12 +28,13 @@ The PDF files belong to the manufacturers and are not copied here. Each link ope
 | L4 | YNR6045-220M | YJYCOIN | [C341068](https://jlcpcb.com/partdetail/C341068) |
 | Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8 | WSD60N10GDN56 | Winsok | [C719101](https://jlcpcb.com/partdetail/C719101) |
 | Q11, Q12 | AO3422 | AOS | [C37130](https://jlcpcb.com/partdetail/C37130) |
-| Q13 | AO3401A | AOS | [C15127](https://jlcpcb.com/partdetail/C15127) |
+| Q13 | AO3422 | AOS | [C37130](https://jlcpcb.com/partdetail/C37130) |
+| Q14 | AO3401A | AOS | [C15127](https://jlcpcb.com/partdetail/C15127) |
 | R1, R26, R49 | FRC0603F5101TS | FOJAN | [C2907044](https://jlcpcb.com/partdetail/C2907044) |
-| R3, R13, R14, R15, R20, R21, R30, R31, R35, R36, R46, R62 | RK73H1JTTD1002F | KOA | [C130232](https://jlcpcb.com/partdetail/C130232) |
+| R3, R13, R14, R15, R20, R21, R30, R31, R35, R36, R46 | RK73H1JTTD1002F | KOA | [C130232](https://jlcpcb.com/partdetail/C130232) |
 | R4 | KNTC0603/10KJ3950 | KUU | [C20612968](https://jlcpcb.com/partdetail/C20612968) |
-| R5, R7, R50, R51, R54 | FRC0603F1003TS | FOJAN | [C2906980](https://jlcpcb.com/partdetail/C2906980) |
-| R8, R61 | ERJPA3F3302V | PANASONIC | [C441929](https://jlcpcb.com/partdetail/C441929) |
+| R5, R7, R50, R51, R54, R61, R62 | FRC0603F1003TS | FOJAN | [C2906980](https://jlcpcb.com/partdetail/C2906980) |
+| R8, R63 | ERJPA3F3302V | PANASONIC | [C441929](https://jlcpcb.com/partdetail/C441929) |
 | R10 | 0603WAF9101T5E | UNI-ROYAL | [C23260](https://jlcpcb.com/partdetail/C23260) |
 | R11, R12 | SCR0603F5R6 | VO | [C3016202](https://jlcpcb.com/partdetail/C3016202) |
 | R16 | RC0603FR-071ML | YAGEO | [C105578](https://jlcpcb.com/partdetail/C105578) |

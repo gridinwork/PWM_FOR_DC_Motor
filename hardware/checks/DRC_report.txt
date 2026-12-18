@@ -1,4 +1,4 @@
-EasyEDA Pro DRC, PCB_PWM v1l, 2026-12-18. Coordinates x, y in units of 10 mil.
+EasyEDA Pro DRC, PCB_PWM v1m, 2026-12-18. Coordinates x, y in units of 10 mil.
 Full list, 16 messages, all expected: 8 silkscreen polarity lines inside the footprints of U9-U12 (Line to TH Pad) and 4 + 4 at the Kelvin pads and tracks of RSHUNT.
 
 8 ('Clearance Error in the same footprint', 'Line to TH Pad', '')
@@ -16,7 +16,7 @@ Full list, 16 messages, all expected: 8 silkscreen polarity lines inside the foo
      (['Track(SP2): e976', 'SMD Pad($2N13): RSHUNT_1'], '0mil', 'Top Layer', ['e993', 'e1152e9'], {'x': 800.9675, 'y': -478.55})
      (['Track(SP): e985', 'SMD Pad($2N13): RSHUNT_1'], '0mil', 'Top Layer', ['e1002', 'e1152e9'], {'x': 800.9675, 'y': -476.55})
 4 ('Clearance Error in the same footprint', 'SMD Pad to SMD Pad', '')
-     (['SMD Pad(GND): RSHUNT_2', 'SMD Pad(SN): RSHUNT_6'], '0mil', 'Top Layer', ['e1152e8', 'e1152e6'], {'x': 776.891, 'y': -484.04605000000004})
      (['SMD Pad(GND): RSHUNT_2', 'SMD Pad(SN2): RSHUNT_4'], '0mil', 'Top Layer', ['e1152e8', 'e1152e7'], {'x': 776.891, 'y': -484.04605000000004})
+     (['SMD Pad(GND): RSHUNT_2', 'SMD Pad(SN): RSHUNT_6'], '0mil', 'Top Layer', ['e1152e8', 'e1152e6'], {'x': 776.891, 'y': -484.04605000000004})
      (['SMD Pad($2N13): RSHUNT_1', 'SMD Pad(SP): RSHUNT_3'], '0mil', 'Top Layer', ['e1152e9', 'e1152e5'], {'x': 801.035, 'y': -476.25})
      (['SMD Pad($2N13): RSHUNT_1', 'SMD Pad(SP2): RSHUNT_5'], '0mil', 'Top Layer', ['e1152e9', 'e1152e4'], {'x': 801.035, 'y': -478.25})

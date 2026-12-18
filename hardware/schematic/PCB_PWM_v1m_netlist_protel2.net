@@ -5423,74 +5423,6 @@ R0603
 ]
 [
 DESIGNATOR
-R57
-FOOTPRINT
-R0805
-PARTTYPE
-0805W8F1501T5E
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Symbol
-0805W8F1501T5E
-Designator
-R57
-Supplier
-LCSC
-Manufacturer
-KOA
-Manufacturer Part
-RK73H2ATTD1501F
-Supplier Part
-C160067
-Value
-
-JLCPCB Part Class
-
-Device
-0805W8F1501T5E
-Unique ID
-gge45
-Name
-1.5kΩ
-Reuse Block
-
-Group ID
-
-Channel ID
-
-LCSC Part Name
-
-Supplier Footprint
-
-Datasheet
-
-Type
-
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Description
-
-3D Model Title
-R0805_L2.0-W1.3-H0.6
-
-*
-]
-[
-DESIGNATOR
 R58
 FOOTPRINT
 R0603
@@ -6571,7 +6503,7 @@ SMC_L6.9-W5.9-LS7.9-RD
 ]
 [
 DESIGNATOR
-Q13
+Q14
 FOOTPRINT
 SOT-23_L2.9-W1.3-P1.90-LS2.4-BR
 PARTTYPE
@@ -6587,7 +6519,7 @@ yes
 Symbol
 AO3401A
 Designator
-Q13
+Q14
 Device
 AO3401A_C15127
 LCSC Part Name
@@ -6649,7 +6581,359 @@ Channel ID
 ]
 [
 DESIGNATOR
+Q13
+FOOTPRINT
+SOT-23_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+AO3422
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+AO3422
+Designator
+Q13
+Device
+AO3422
+LCSC Part Name
+
+Supplier Part
+C37130
+Manufacturer
+AOS
+Manufacturer Part
+AO3422
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+Number
+
+Drain to Source Voltage
+
+Current - Continuous Drain(Id)
+
+RDS(on)
+
+Pd - Power Dissipation
+
+Gate Threshold Voltage (Vgs(th))
+
+Gate Charge(Qg)
+
+Input Capacitance(Ciss)
+
+Reverse Transfer Capacitance (Crss@Vds)
+
+Operating Temperature
+
+Configuration
+
+Type
+
+Output Capacitance(Coss)
+
+Vgs
+
+Name
+AO3422
+Description
+
+Unique ID
+gge65
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
 R61
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F1003TS
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+FRC0603F1003TS
+Designator
+R61
+Device
+FRC0603F1003TS
+Unique ID
+gge66
+LCSC Part Name
+
+Supplier Part
+C2906980
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F1003TS
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Name
+100kΩ
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+D13
+FOOTPRINT
+SOD-123_L2.8-W1.8-LS3.7-RD
+PARTTYPE
+BZT52C10_C2103
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+BZT52C10
+Designator
+D13
+Supplier
+LCSC
+Manufacturer Part
+BZT52C10
+Manufacturer
+CJ(江苏长电/长晶)
+Supplier Part
+C2103
+JLCPCB Part Class
+
+Device
+BZT52C10_C2103
+LCSC Part Name
+
+Supplier Footprint
+
+Datasheet
+
+3D Model Title
+SOD-123_L2.8-W1.8-LS3.7-RD
+Diode Configuration
+
+Zener Voltage(Nom)
+
+Reverse Leakage Current (Ir)
+
+Zener Voltage(Range)
+
+Pd - Power Dissipation
+
+Impedance(Zzt)
+
+Impedance(Zzk)
+
+Operating Junction Temperature Range
+
+Tolerance
+
+Name
+BZT52C10
+Description
+
+Unique ID
+gge67
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C48
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B103KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10B103KB8NNNC
+Designator
+C48
+Device
+CL10B103KB8NNNC
+LCSC Part Name
+
+Supplier Part
+C1589
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B103KB8NNNC
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Name
+10nF
+Description
+
+Unique ID
+gge68
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R62
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F1003TS
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+FRC0603F1003TS
+Designator
+R62
+Device
+FRC0603F1003TS
+Unique ID
+gge69
+LCSC Part Name
+
+Supplier Part
+C2906980
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F1003TS
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+
+Value
+
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Name
+100kΩ
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R63
 FOOTPRINT
 R0603
 PARTTYPE
@@ -6665,7 +6949,7 @@ yes
 Symbol
 ERJPA3F3302V
 Designator
-R61
+R63
 Supplier
 LCSC
 Supplier Part
@@ -6705,7 +6989,7 @@ Name
 Description
 
 Unique ID
-gge65
+gge70
 Reuse Block
 
 Group ID
@@ -6717,35 +7001,35 @@ Channel ID
 ]
 [
 DESIGNATOR
-R62
+R57
 FOOTPRINT
-R0603
+R0805
 PARTTYPE
-RK73H1JTTD1002F
+RK73H2ATTD1501F
 DESCRIPTION
 
 Component Kind
 Standard
+Unique ID
+gge71
 Add into BOM
 yes
 Convert to PCB
 yes
 Symbol
-RK73H1JTTD1002F
+RK73H2ATTD1501F
 Designator
-R62
+R57
 Device
-RK73H1JTTD1002F
-Unique ID
-gge66
+RK73H2ATTD1501F
 LCSC Part Name
 
 Supplier Part
-C130232
+C160067
 Manufacturer
 KOA
 Manufacturer Part
-RK73H1JTTD1002F
+RK73H2ATTD1501F
 Supplier Footprint
 
 JLCPCB Part Class
@@ -6755,7 +7039,7 @@ Datasheet
 Supplier
 LCSC
 3D Model Title
-R0603
+R0805_L2.0-W1.3-H0.6
 Type
 
 Value
@@ -6771,7 +7055,7 @@ Temperature Coefficient
 Operating Temperature
 
 Name
-10kΩ
+1.5kΩ
 Description
 
 Reuse Block
@@ -6814,6 +7098,9 @@ C44-2 HGC0805R5106K500NSLJ-2 Passive
 C45-2 HGC0805R5106K500NSLJ-2 Passive 
 F4-2 BSMD1206C-1100T-2 Passive 
 D2-1 SMDJ24A_C438159-K Passive 
+Q14-2 AO3401A_C15127-S Passive 
+D13-1 BZT52C10_C2103-K Input   
+C48-1 CL10B103KB8NNNC-1 Input   
 )
 (
 $2N5 
@@ -6831,7 +7118,7 @@ C9-1 CL10B105KB8NQNC-1 Passive
 C40-2 CL10B104KB8NNNC-2 Input   
 F4-1 BSMD1206C-1100T-1 Passive 
 TP1-1 TestPoint-1.5mm-1 Passive 
-R61-1 ERJPA3F3302V-1 Input   
+R61-1 FRC0603F1003TS-1 Passive 
 )
 (
 $2N124 
@@ -6932,8 +7219,8 @@ D12-1 BAT54S-1 Passive
 TP5-1 TestPoint-1.5mm-1 Passive 
 TP6-1 TestPoint-1.5mm-1 Passive 
 D2-2 SMDJ24A_C438159-A Passive 
-Q13-3 AO3401A_C15127-D Passive 
-R62-2 RK73H1JTTD1002F-2 Input   
+Q13-2 AO3422-S Passive 
+R63-2 ERJPA3F3302V-2 Input   
 )
 (
 DRVOCP_VREF 
@@ -6972,12 +7259,12 @@ RIDRIVE-2 RC0603FR-0768KL-2 Input
 ESTOP_OK 
 U2-13 DRV8701PRGER-nSLEEP Input   
 U7-3 STM32F107VCT6-PE4 Passive 
-R57-2 0805W8F1501T5E-2 Input   
 R58-1 0603WAF4700T5E-1 Input   
 C46-2 CL10B104KB8NNNC-2 Input   
 D11-3 BAT54S-3 Passive 
 TP4-1 TestPoint-1.5mm-1 Passive 
-Q13-2 AO3401A_C15127-S Passive 
+Q13-3 AO3422-D Passive 
+R57-2 RK73H2ATTD1501F-2 Passive 
 )
 (
 DRV_IN2 
@@ -7374,18 +7661,30 @@ R46-1 RK73H1JTTD1002F-1 Input
 R54-2 FRC0603F1003TS-2 Passive 
 )
 (
-ESTOP_NC 
-R57-1 0805W8F1501T5E-1 Input   
-X5-2 DB125-2.54-3P-GN-S-2 Passive 
-)
-(
 ESTOP_NO_IN 
 R59-1 0805W8F1501T5E-1 Input   
 X5-3 DB125-2.54-3P-GN-S-3 Passive 
 )
 (
-VM_OK 
-Q13-1 AO3401A_C15127-G Passive 
-R61-2 ERJPA3F3302V-2 Input   
-R62-1 RK73H1JTTD1002F-1 Input   
+ESTOP_NC 
+X5-2 DB125-2.54-3P-GN-S-2 Passive 
+R57-1 RK73H2ATTD1501F-1 Passive 
+)
+(
+VM_FLT 
+Q14-3 AO3401A_C15127-D Passive 
+R62-1 FRC0603F1003TS-1 Passive 
+)
+(
+VM_SNS 
+Q14-1 AO3401A_C15127-G Passive 
+R61-2 FRC0603F1003TS-2 Passive 
+D13-2 BZT52C10_C2103-A Input   
+C48-2 CL10B103KB8NNNC-2 Input   
+)
+(
+VM_KILL 
+Q13-1 AO3422-G Passive 
+R62-2 FRC0603F1003TS-2 Passive 
+R63-1 ERJPA3F3302V-1 Input   
 )
